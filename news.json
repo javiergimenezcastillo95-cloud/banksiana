@@ -1,6 +1,6 @@
 {
 "updatedAt": "2026-11-29T13:30:00+01:00",
-"count": 109,
+"count": 102,
 "items": [
 {
 "id": "2026-11-27-atl-mellanskog-storm",
@@ -195,57 +195,6 @@
 "almsjuka",
 "Gotland",
 "sanidad"
-],
-"added": "2026-11-29T13:30:00+01:00"
-},
-{
-"id": "2026-11-25-sks-trakasserier",
-"date": "2026-11-25",
-"region": "se",
-"category": "industria",
-"source": "Skogsstyrelsen",
-"lang": "sv",
-"url": "https://www.skogsstyrelsen.se/",
-"title": "Skogsbranschens fem löften ska stoppa trakasserierna",
-"headline": "31 actores del sector forestal sueco firman cinco compromisos contra el acoso",
-"summary": "Skogsstyrelsen y otras 30 organizaciones piden tolerancia cero frente al acoso sexual en una tribuna en Dagens Industri, con cinco promesas para acelerar el cambio del entorno laboral.",
-"tags": [
-"trabajo",
-"sector"
-],
-"added": "2026-11-29T13:30:00+01:00"
-},
-{
-"id": "2026-11-11-ski-vagnat",
-"date": "2026-11-11",
-"region": "se",
-"category": "suministro",
-"source": "Skogsindustrierna",
-"lang": "sv",
-"url": "https://www.skogsindustrierna.se/",
-"title": "DEBATT: Staten måste ta ett större ansvar för Sveriges längsta vägnät",
-"headline": "Skogsindustrierna pide al Estado más responsabilidad sobre la red de caminos privados",
-"summary": "La patronal reclama que el Estado se implique más en la red viaria más extensa del país, los caminos privados y forestales por los que sale la madera.",
-"tags": [
-"caminos forestales",
-"logística"
-],
-"added": "2026-11-29T13:30:00+01:00"
-},
-{
-"id": "2026-11-16-ski-energi",
-"date": "2026-11-16",
-"region": "se",
-"category": "politica",
-"source": "Skogsindustrierna",
-"lang": "sv",
-"url": "https://www.skogsindustrierna.se/",
-"title": "DEBATT: Det krävs stabila regler i energipolitiken",
-"headline": "Sindicatos y patronal piden reglas estables en la política energética sueca",
-"summary": "En SvD Debatt, representantes de la industria sostienen que Suecia necesita reglas de juego estables en energía para mantener su competitividad global.",
-"tags": [
-"energía",
-"competitividad"
 ],
 "added": "2026-11-29T13:30:00+01:00"
 },
@@ -861,24 +810,6 @@
 "added": "2026-11-29T13:30:00+01:00"
 },
 {
-"id": "2026-11-26-euwid-price-hikes",
-"date": "2026-11-26",
-"region": "eu",
-"category": "mercados",
-"source": "EUWID Pulp & Paper",
-"lang": "en",
-"url": "https://www.euwid-paper.com/news/",
-"title": "Sappi, Burgo, Navigator and Sofidel announce price increases",
-"headline": "Ola de subidas de precios del papel en Europa para 2027",
-"summary": "Sappi Europe sube un 10–12 % el papel gráfico desde enero; Burgo hasta un 10 %; Navigator y Sofidel suben el tisú. Las papeleras intentan trasladar costes.",
-"tags": [
-"papel",
-"precios",
-"tisú"
-],
-"added": "2026-11-29T13:30:00+01:00"
-},
-{
 "id": "2026-11-24-euwid-norske-pm6",
 "date": "2026-11-24",
 "region": "se",
@@ -1071,23 +1002,6 @@
 "added": "2026-11-29T13:30:00+01:00"
 },
 {
-"id": "2026-11-06-uef-nrr",
-"date": "2026-11-06",
-"region": "eu",
-"category": "politica",
-"source": "UEF",
-"lang": "en",
-"url": "https://www.european-foresters.eu/",
-"title": "What is needed for the Nature Restoration Regulation NRR",
-"headline": "Los forestales europeos publican un libro blanco sobre la Ley de Restauración",
-"summary": "La Unión de Forestales Europeos recoge las conclusiones de su seminario de alto nivel en Berlín (27 de octubre).",
-"tags": [
-"Nature Restoration Law",
-"UEF"
-],
-"added": "2026-11-29T13:30:00+01:00"
-},
-{
 "id": "2026-11-27-bloomberg-canada-aid",
 "date": "2026-11-27",
 "region": "na",
@@ -1154,23 +1068,6 @@
 "tags": [
 "futuros",
 "EE. UU."
-],
-"added": "2026-11-29T13:30:00+01:00"
-},
-{
-"id": "2026-11-17-gwmi-na-sawmills",
-"date": "2026-11-17",
-"region": "na",
-"category": "industria",
-"source": "Global Wood Markets Info",
-"lang": "en",
-"url": "https://www.globalwoodmarketsinfo.com/",
-"title": "North American sawmills close as new capacity takes shape",
-"headline": "Cierran aserraderos en Norteamérica mientras toma forma nueva capacidad",
-"summary": "El mapa industrial se reordena: cierres en unas regiones y proyectos nuevos en otras.",
-"tags": [
-"aserraderos",
-"capacidad"
 ],
 "added": "2026-11-29T13:30:00+01:00"
 },
@@ -1375,23 +1272,6 @@
 "tags": [
 "mass timber",
 "EE. UU."
-],
-"added": "2026-11-29T13:30:00+01:00"
-},
-{
-"id": "2026-11-18-afpa-printing",
-"date": "2026-11-18",
-"region": "na",
-"category": "mercados",
-"source": "AF&PA",
-"lang": "en",
-"url": "https://www.afandpa.org/news",
-"title": "AF&PA Releases October 2026 Printing-Writing Monthly Report",
-"headline": "Los envíos de papel de impresión y escritura en EE. UU. caen un 10 % en el año",
-"summary": "Datos acumulados hasta octubre frente al mismo periodo de 2025.",
-"tags": [
-"papel",
-"estadística"
 ],
 "added": "2026-11-29T13:30:00+01:00"
 },
@@ -1903,5 +1783,25 @@
 ],
 "added": "2026-11-29T13:50:00+01:00"
 }
+],
+"highlights": {
+"week": "Semana del 22 al 28 de noviembre de 2026",
+"items": [
+{
+"id": "2026-11-24-gwmi-pine-storm",
+"title": "Suecia absorbe la madera de la tormenta Johannes y la troza de pino vuelve a subir",
+"note": "Con la recogida de los unos 11 millones de m³ derribados casi terminada, los compradores del centro de Suecia suben 40 SEK/m³ la troza de pino y Mellanskog también eleva precios. Aun así, el pino de clase 1 sigue un 21 % por debajo de hace un año: el excedente se está absorbiendo, pero el mercado de troza aún no se ha recuperado."
+},
+{
+"id": "2026-11-27-bloomberg-canada-aid",
+"title": "Canadá amplía la ayuda a su madera blanda mientras pleitea con EE. UU.",
+"note": "Ottawa añade un nuevo paquete de apoyo al sector y Canadá recurre ante paneles del T-MEC los derechos de EE. UU. Con el SPF 2x4 de referencia en 400 US$/mfbm y aserraderos recortando capacidad, la política comercial sigue marcando el suministro norteamericano."
+},
+{
+"id": "2026-11-26-polygon-eudr-germany",
+"title": "Alemania presiona para suavizar la EUDR en regiones sin riesgo de deforestación",
+"note": "El Bundestag y el Bundesrat piden a la UE aliviar las obligaciones para productores sin riesgo. Junto al aviso de CEI-Bois sobre el peso acumulado de la normativa europea, la regulación vuelve a ser la principal preocupación del suministro de madera en Europa."
+}
 ]
+}
 }
