@@ -18,7 +18,7 @@
 /* BRAND Banksiana, mark: a symmetric tiered pine with needle sprays, ivory line on spruce (ivory on spruce, brass ground line)
    VOICE everyday work tool: a trade-press reader for a forestry student, dense and calm
    IDEA a roadside timber pile (välta) drawn like an engraving: every log end is one story
-   PICTURE the last two weeks as stacked log ends in fine ivory line on spruce green, tone on tone; click a log to jump to its story
+   PICTURE (old) the last two weeks as stacked log ends in fine ivory line on spruce green, tone on tone; click a log to jump to its story
    COLOUR spruce green band, white paper, ivory linework, one muted brass accent; category hues kept sober
    TYPE Barlow Condensed 700 display (forest-road signage) + Barlow text
    LAYOUT laptop: band with title row then full-width pile; sticky filters; feed + side column. phone: title, pile, filters, feed, side */
@@ -32,7 +32,12 @@ a{color:inherit}
 button{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--mark);outline-offset:2px}
 .in{max-width:1240px;margin:0 auto;padding-inline:max(4vw,16px)}
-.band{background:var(--band);color:var(--paper)}
+.band{position:relative;isolation:isolate;color:var(--paper);background:#0b2a1f url(img/aprovechamiento-1920.jpg) center 58%/cover no-repeat}
+.band::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(7,30,21,.9) 0%,rgba(7,30,21,.62) 45%,rgba(7,30,21,.32) 100%),linear-gradient(0deg,rgba(7,30,21,.6) 0%,rgba(7,30,21,0) 45%)}
+.band .in{min-height:clamp(380px,40vw,540px);display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:clamp(28px,4vw,52px)}
+.band .top{width:100%}
+@media(max-width:1100px){.band{background-image:url(img/aprovechamiento-1080.jpg)}}
+@media(max-width:700px){.band{background-position:68% 50%}.band::before{background:linear-gradient(0deg,rgba(7,30,21,.92) 0%,rgba(7,30,21,.7) 55%,rgba(7,30,21,.35) 100%)}.band .in{min-height:520px}}
 .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:16px 32px;align-items:end;padding-top:clamp(20px,3vw,36px)}
 h1{font:700 clamp(40px,6vw,56px)/1.05 "Barlow Condensed",sans-serif;letter-spacing:-.01em;margin:0}
 .brand{display:flex;align-items:flex-end;gap:clamp(10px,1.4vw,16px)}
@@ -41,23 +46,10 @@ h1{font:700 clamp(40px,6vw,56px)/1.05 "Barlow Condensed",sans-serif;letter-spaci
 .mark .st,.mark .nd{fill:none;stroke:var(--paper);stroke-linecap:round}
 .mark .st{stroke-width:.95}.mark .nd{stroke-width:.58}
 .mark .gd{fill:none;stroke:var(--mark);stroke-width:1.1;stroke-linecap:round}
-.sub{margin:6px 0 0;font-size:17px;color:#cfdcd3;max-width:60ch}
-.stats{margin:10px 0 0;font-size:14px;color:#a9c2b3;font-variant-numeric:tabular-nums}
-.stats b{color:var(--paper);font-weight:600}
+.sub{margin:10px 0 0;font-size:19px;color:#e3ebe5;text-shadow:0 1px 2px rgba(0,0,0,.35);max-width:60ch}
 .search{display:flex;flex-direction:column;gap:6px}
-.search label{font-size:14px;color:#cfdcd3}
+.search label{font-size:14px;color:#e3ebe5;text-shadow:0 1px 2px rgba(0,0,0,.5)}
 .search input{width:100%;height:46px;border-radius:8px;border:1px solid #2f6a51;background:#f7f9f6;color:#14201a;font:16px Barlow,sans-serif;padding:0 14px}
-.fig{position:relative;height:clamp(150px,22vw,240px);margin-top:8px}
-.fig svg{position:absolute;inset:0;width:100%;height:100%;display:block}
-.fig .empty{position:absolute;left:0;bottom:24px;color:#a9c2b3;font-size:15px}
-.log{cursor:pointer;transition:opacity .25s}
-.lf{fill:url(#endgrain);stroke:#e6e1d2;stroke-width:1.3}
-.rg{fill:none;stroke:rgba(230,225,210,.3);stroke-width:.8}
-.pt{fill:rgba(230,225,210,.55)}
-.log:hover .lf,.log:focus .lf{stroke:#cfb47e;stroke-width:2.2}
-.log:focus{outline:none}
-.t0{fill:var(--band2)}
-.t1{fill:var(--band3);opacity:.7}
 .bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
 .regs{display:flex;flex-wrap:wrap;gap:6px;padding-top:12px;align-items:center}
 .seg{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--rule);background:var(--bg);cursor:pointer;font-weight:600;font-size:15px}
@@ -114,7 +106,7 @@ footer{font-size:13px;color:var(--muted);padding:0 0 32px}
 @media(min-width:1000px){.cats{flex-wrap:wrap;overflow:visible}}
 @media(max-width:980px){.main{grid-template-columns:minmax(0,1fr);gap:0}aside{border-top:2px solid var(--ink);margin-top:32px}}
 @media(max-width:700px){.top{grid-template-columns:minmax(0,1fr)}.regs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.regs::-webkit-scrollbar{display:none}.seg{flex:none;min-height:40px;padding:0 14px}.item h3{font-size:18px}.item{scroll-margin-top:170px}}
-@media(prefers-reduced-motion:reduce){.item.flash{animation:none}.log{transition:none}}
+@media(prefers-reduced-motion:reduce){.item.flash{animation:none}}
 </style>
 </head>
 <body>
@@ -124,14 +116,12 @@ footer{font-size:13px;color:var(--muted);padding:0 0 32px}
       <div>
         <h1 class="brand"><svg class="mark" viewBox="5 1 50 90" aria-hidden="true" focusable="false"><path class="gd" d="M7 88.6Q30 86.6 53 88.6"/><path class="tk" d="M28.95 88.0 C29.3 70 29.65 40 29.85 8.0 L30.15 8.0 C30.35 40 30.7 70 31.05 88.0 Q31.2 88.3 32.2 88.4 L27.8 88.4 Q28.8 88.3 29.25 88.0Z"/><path class="st" d="M30 14L26.24 12.63M30 14L33.76 12.63M30 20.5L23.99 18.31M30 20.5L36.01 18.31M30 28L21.73 24.99M30 28L38.27 24.99M30 36.5L19.66 32.74M25.35 34.81L22.57 35.5M22.97 33.94L21.29 31.63M30 36.5L40.34 32.74M34.65 34.81L37.43 35.5M37.03 33.94L38.71 31.63M30 45.5L17.78 41.05M24.5 43.5L21.22 44.32M21.69 42.48L19.71 39.74M30 45.5L42.22 41.05M35.5 43.5L38.78 44.32M38.31 42.48L40.29 39.74M30 54.5L16.09 49.44M23.74 52.22L20.01 53.15M20.54 51.06L18.28 47.94M30 54.5L43.91 49.44M36.26 52.22L39.99 53.15M39.46 51.06L41.72 47.94M30 63.5L14.78 57.96M23.15 61.01L19.06 62.03M19.65 59.73L17.17 56.32M30 63.5L45.22 57.96M36.85 61.01L40.94 62.03M40.35 59.73L42.83 56.32M30 16L30 5"/><path class="nd" d="M29.44 13.79L27.94 14.34M29.44 13.79L28.64 12.41M27.84 13.21L25.61 14.02M27.84 13.21L26.65 11.16M26.24 12.63L25.06 13.06M26.24 12.63L25.61 11.54M26.24 12.63L24.71 12.53M26.24 12.63L24.8 12.11M26.24 12.63L25 11.73M30.56 13.79L31.36 12.41M30.56 13.79L32.06 14.34M32.16 13.21L33.35 11.16M32.16 13.21L34.39 14.02M33.76 12.63L34.39 11.54M33.76 12.63L34.94 13.06M33.76 12.63L35 11.73M33.76 12.63L35.2 12.11M33.76 12.63L35.29 12.53M29.1 20.17L27.45 20.77M29.1 20.17L28.22 18.65M27.39 19.55L24.99 20.43M27.39 19.55L26.12 17.34M25.69 18.93L23.44 19.75M25.69 18.93L24.49 16.86M23.99 18.31L22.69 18.78M23.99 18.31L23.3 17.12M23.99 18.31L22.31 18.19M23.99 18.31L22.4 17.74M23.99 18.31L22.62 17.32M30.9 20.17L31.78 18.65M30.9 20.17L32.55 20.77M32.61 19.55L33.88 17.34M32.61 19.55L35.01 20.43M34.31 18.93L35.51 16.86M34.31 18.93L36.56 19.75M36.01 18.31L36.7 17.12M36.01 18.31L37.31 18.78M36.01 18.31L37.38 17.32M36.01 18.31L37.6 17.74M36.01 18.31L37.69 18.19M27.52 27.1L25.72 27.75M27.52 27.1L26.56 25.44M25.59 26.39L22.97 27.35M25.59 26.39L24.2 23.98M23.66 25.69L21.21 26.58M23.66 25.69L22.36 23.43M21.73 24.99L20.32 25.51M21.73 24.99L20.98 23.69M21.73 24.99L19.9 24.86M21.73 24.99L20.01 24.36M21.73 24.99L20.25 23.91M32.48 27.1L33.44 25.44M32.48 27.1L34.28 27.75M34.41 26.39L35.8 23.98M34.41 26.39L37.03 27.35M36.34 25.69L37.64 23.43M36.34 25.69L38.79 26.58M38.27 24.99L39.02 23.69M38.27 24.99L39.68 25.51M38.27 24.99L39.75 23.91M38.27 24.99L39.99 24.36M38.27 24.99L40.1 24.86M26.9 35.37L24.96 36.08M26.9 35.37L25.87 33.59M25.09 34.71L22.4 35.69M25.09 34.71L23.66 32.24M23.28 34.05L20.41 35.1M23.28 34.05L21.75 31.41M21.47 33.4L19.05 34.28M21.47 33.4L20.18 31.16M19.66 32.74L18.14 33.29M19.66 32.74L18.85 31.33M19.66 32.74L17.69 32.6M19.66 32.74L17.81 32.06M19.66 32.74L18.06 31.58M24.79 34.95L23.76 36.36M24.79 34.95L23.22 34.18M23.68 35.22L22.16 37.33M23.68 35.22L21.35 34.08M22.57 35.5L21.76 36.61M22.57 35.5L21.33 34.89M22.57 35.5L21.12 36.34M22.57 35.5L20.94 35.91M22.57 35.5L20.89 35.44M22.63 33.48L20.93 33.06M22.63 33.48L22.76 31.73M21.96 32.55L19.44 31.92M21.96 32.55L22.14 29.96M21.29 31.63L19.95 31.29M21.29 31.63L21.39 30.25M21.29 31.63L19.97 30.59M21.29 31.63L20.3 30.27M21.29 31.63L20.72 30.05M33.1 35.37L34.13 33.59M33.1 35.37L35.04 36.08M34.91 34.71L36.34 32.24M34.91 34.71L37.6 35.69M36.72 34.05L38.25 31.41M36.72 34.05L39.59 35.1M38.53 33.4L39.82 31.16M38.53 33.4L40.95 34.28M40.34 32.74L41.15 31.33M40.34 32.74L41.86 33.29M40.34 32.74L41.94 31.58M40.34 32.74L42.19 32.06M40.34 32.74L42.31 32.6M35.21 34.95L36.78 34.18M35.21 34.95L36.24 36.36M36.32 35.22L38.65 34.08M36.32 35.22L37.84 37.33M37.43 35.5L38.67 34.89M37.43 35.5L38.24 36.61M37.43 35.5L39.11 35.44M37.43 35.5L39.06 35.91M37.43 35.5L38.88 36.34M37.37 33.48L37.24 31.73M37.37 33.48L39.07 33.06M38.04 32.55L37.86 29.96M38.04 32.55L40.56 31.92M38.71 31.63L38.61 30.25M38.71 31.63L40.05 31.29M38.71 31.63L39.28 30.05M38.71 31.63L39.7 30.27M38.71 31.63L40.03 30.59M26.34 44.17L24.27 44.92M26.34 44.17L25.24 42.27M24.62 43.54L21.89 44.54M24.62 43.54L23.17 41.02M22.91 42.92L19.85 44.04M22.91 42.92L21.28 40.1M21.2 42.3L18.26 43.37M21.2 42.3L19.64 39.59M19.49 41.68L17.08 42.55M19.49 41.68L18.21 39.45M17.78 41.05L16.16 41.64M17.78 41.05L16.92 39.56M17.78 41.05L15.69 40.91M17.78 41.05L15.81 40.33M17.78 41.05L16.08 39.82M23.85 43.66L22.75 45.17M23.85 43.66L22.17 42.85M22.54 43.99L20.91 46.23M22.54 43.99L20.05 42.78M21.22 44.32L20.36 45.5M21.22 44.32L19.9 43.67M21.22 44.32L19.67 45.21M21.22 44.32L19.49 44.75M21.22 44.32L19.44 44.25M21.3 41.93L19.49 41.48M21.3 41.93L21.43 40.07M20.5 40.84L17.82 40.17M20.5 40.84L20.69 38.07M19.71 39.74L18.28 39.39M19.71 39.74L19.81 38.28M19.71 39.74L18.3 38.64M19.71 39.74L18.66 38.3M19.71 39.74L19.09 38.06M33.66 44.17L34.76 42.27M33.66 44.17L35.73 44.92M35.38 43.54L36.83 41.02M35.38 43.54L38.11 44.54M37.09 42.92L38.72 40.1M37.09 42.92L40.15 44.04M38.8 42.3L40.36 39.59M38.8 42.3L41.74 43.37M40.51 41.68L41.79 39.45M40.51 41.68L42.92 42.55M42.22 41.05L43.08 39.56M42.22 41.05L43.84 41.64M42.22 41.05L43.92 39.82M42.22 41.05L44.19 40.33M42.22 41.05L44.31 40.91M36.15 43.66L37.83 42.85M36.15 43.66L37.25 45.17M37.46 43.99L39.95 42.78M37.46 43.99L39.09 46.23M38.78 44.32L40.1 43.67M38.78 44.32L39.64 45.5M38.78 44.32L40.56 44.25M38.78 44.32L40.51 44.75M38.78 44.32L40.33 45.21M38.7 41.93L38.57 40.07M38.7 41.93L40.51 41.48M39.5 40.84L39.31 38.07M39.5 40.84L42.18 40.17M40.29 39.74L40.19 38.28M40.29 39.74L41.72 39.39M40.29 39.74L40.91 38.06M40.29 39.74L41.34 38.3M40.29 39.74L41.7 38.64M25.83 52.98L23.65 53.77M25.83 52.98L24.67 50.98M24.21 52.39L21.41 53.41M24.21 52.39L22.72 49.82M22.58 51.8L19.42 52.95M22.58 51.8L20.9 48.88M20.96 51.21L17.73 52.38M20.96 51.21L19.24 48.24M19.34 50.62L16.38 51.7M19.34 50.62L17.76 47.89M17.72 50.03L15.29 50.91M17.72 50.03L16.43 47.8M16.09 49.44L14.38 50.06M16.09 49.44L15.18 47.86M16.09 49.44L13.88 49.28M16.09 49.44L14.01 48.68M16.09 49.44L14.3 48.13M22.99 52.41L21.84 54M22.99 52.41L21.23 51.55M21.5 52.78L19.79 55.14M21.5 52.78L18.88 51.5M20.01 53.15L19.1 54.4M20.01 53.15L18.62 52.47M20.01 53.15L18.37 54.1M20.01 53.15L18.18 53.61M20.01 53.15L18.12 53.09M20.09 50.44L18.18 49.96M20.09 50.44L20.23 48.47M19.19 49.19L16.35 48.48M19.19 49.19L19.39 46.28M18.28 47.94L16.78 47.57M18.28 47.94L18.39 46.4M18.28 47.94L16.8 46.78M18.28 47.94L17.17 46.42M18.28 47.94L17.64 46.17M34.17 52.98L35.33 50.98M34.17 52.98L36.35 53.77M35.79 52.39L37.28 49.82M35.79 52.39L38.59 53.41M37.42 51.8L39.1 48.88M37.42 51.8L40.58 52.95M39.04 51.21L40.76 48.24M39.04 51.21L42.27 52.38M40.66 50.62L42.24 47.89M40.66 50.62L43.62 51.7M42.28 50.03L43.57 47.8M42.28 50.03L44.71 50.91M43.91 49.44L44.82 47.86M43.91 49.44L45.62 50.06M43.91 49.44L45.7 48.13M43.91 49.44L45.99 48.68M43.91 49.44L46.12 49.28M37.01 52.41L38.77 51.55M37.01 52.41L38.16 54M38.5 52.78L41.12 51.5M38.5 52.78L40.21 55.14M39.99 53.15L41.38 52.47M39.99 53.15L40.9 54.4M39.99 53.15L41.88 53.09M39.99 53.15L41.82 53.61M39.99 53.15L41.63 54.1M39.91 50.44L39.77 48.47M39.91 50.44L41.82 49.96M40.81 49.19L40.61 46.28M40.81 49.19L43.65 48.48M41.72 47.94L41.61 46.4M41.72 47.94L43.22 47.57M41.72 47.94L42.36 46.17M41.72 47.94L42.83 46.42M41.72 47.94L43.2 46.78M25.43 61.84L23.17 62.66M25.43 61.84L24.23 59.75M23.91 61.28L21.09 62.31M23.91 61.28L22.41 58.68M22.39 60.73L19.18 61.9M22.39 60.73L20.68 57.77M20.87 60.18L17.49 61.4M20.87 60.18L19.07 57.07M19.34 59.62L16.07 60.81M19.34 59.62L17.6 56.6M17.82 59.07L14.88 60.14M17.82 59.07L16.25 56.35M16.3 58.51L13.88 59.39M16.3 58.51L15.01 56.28M14.78 57.96L13 58.61M14.78 57.96L13.83 56.32M14.78 57.96L12.47 57.8M14.78 57.96L12.61 57.17M14.78 57.96L12.91 56.6M22.33 61.21L21.13 62.87M22.33 61.21L20.49 60.31M20.7 61.62L18.91 64.07M20.7 61.62L17.97 60.29M19.06 62.03L18.12 63.33M19.06 62.03L17.62 61.32M19.06 62.03L17.36 63.01M19.06 62.03L17.16 62.5M19.06 62.03L17.1 61.96M19.15 59.05L17.17 58.56M19.15 59.05L19.3 57.01M18.16 57.69L15.22 56.95M18.16 57.69L18.37 54.66M17.17 56.32L15.61 55.94M17.17 56.32L17.28 54.72M17.17 56.32L15.63 55.12M17.17 56.32L16.02 54.74M17.17 56.32L16.5 54.48M34.57 61.84L35.77 59.75M34.57 61.84L36.83 62.66M36.09 61.28L37.59 58.68M36.09 61.28L38.91 62.31M37.61 60.73L39.32 57.77M37.61 60.73L40.82 61.9M39.13 60.18L40.93 57.07M39.13 60.18L42.51 61.4M40.66 59.62L42.4 56.6M40.66 59.62L43.93 60.81M42.18 59.07L43.75 56.35M42.18 59.07L45.12 60.14M43.7 58.51L44.99 56.28M43.7 58.51L46.12 59.39M45.22 57.96L46.17 56.32M45.22 57.96L47 58.61M45.22 57.96L47.09 56.6M45.22 57.96L47.39 57.17M45.22 57.96L47.53 57.8M37.67 61.21L39.51 60.31M37.67 61.21L38.87 62.87M39.3 61.62L42.03 60.29M39.3 61.62L41.09 64.07M40.94 62.03L42.38 61.32M40.94 62.03L41.88 63.33M40.94 62.03L42.9 61.96M40.94 62.03L42.84 62.5M40.94 62.03L42.64 63.01M40.85 59.05L40.7 57.01M40.85 59.05L42.83 58.56M41.84 57.69L41.63 54.66M41.84 57.69L44.78 56.95M42.83 56.32L42.72 54.72M42.83 56.32L44.39 55.94M42.83 56.32L43.5 54.48M42.83 56.32L43.98 54.74M42.83 56.32L44.37 55.12M30 16L28.65 14.14M30 16L31.35 14.14M30 14.43L28.31 12.1M30 14.43L31.69 12.1M30 12.86L28.08 10.21M30 12.86L31.92 10.21M30 11.29L27.98 8.51M30 11.29L32.02 8.51M30 9.71L28.04 7.01M30 9.71L31.96 7.01M30 8.14L28.24 5.72M30 8.14L31.76 5.72M30 6.57L28.55 4.58M30 6.57L31.45 4.58M30 5L28.93 3.53M30 5L31.07 3.53M30 5L29.39 2.88M30 5L30 2.79M30 5L30.61 2.88"/></svg><span>Banksiana</span></h1>
         <p class="sub">Últimas noticias del sector forestal:</p>
-        <p class="stats" id="stats">Cargando noticias…</p>
       </div>
       <div class="search">
         <label for="q">Buscar en titulares, resúmenes y fuentes</label>
         <input id="q" type="search" placeholder="EUDR, Holmen, sågtimmer…" autocomplete="off">
       </div>
     </div>
-    <div class="fig" id="fig" aria-label="Pila de madera: cada tronco es una noticia de las últimas dos semanas"><svg id="pile" role="img"></svg></div>
   </div>
 </header>
 
@@ -166,7 +156,7 @@ footer{font-size:13px;color:var(--muted);padding:0 0 32px}
     </section>
   </aside>
 </div>
-<footer class="in">Titulares originales enlazados a su fuente; resúmenes breves en español. Se añaden noticias nuevas cada domingo.</footer>
+<footer class="in">Titulares originales enlazados a su fuente; resúmenes breves en español. Se añaden noticias nuevas cada domingo. Foto de cabecera: Gräsmark, <a href="https://commons.wikimedia.org/wiki/File:JohnD1470.jpg">Wikimedia Commons</a> (dominio público).</footer>
 
 <script>
 {
@@ -236,46 +226,8 @@ function renderPulse(){
   $("#pulseSub").textContent=`${w.length} noticias de los últimos 7 días · ${REG[state.region]==="Todo"?"todas las regiones":REG[state.region]}`;
   $("#pulse").innerHTML=CATS.filter(([k])=>cnt[k]).sort((a,b)=>cnt[b[0]]-cnt[a[0]]).map(([k,l,c])=>`<button class="row" type="button" data-c="${k}" style="--c:${c}"><span class="lbl">${l}</span><span class="track"><span class="fill" style="display:block;width:${(cnt[k]/max*100).toFixed(1)}%"></span></span><span class="v">${cnt[k]}</span></button>`).join("")||`<p class="s">Sin noticias esta semana en esta región.</p>`;
 }
-function renderStats(){
-  if(!loaded)return;
-  const srcs=new Set(items.map(n=>n.source)).size;
-  const stamp=meta&&meta.updatedAt?meta.updatedAt:items.reduce((m,n)=>n.added>m?n.added:m,"");
-  const nNew=prevVisit?items.filter(n=>n.added>prevVisit).length:0;
-  $("#stats").innerHTML=`<b>${items.length}</b> noticias · <b>${srcs}</b> fuentes${stamp?` · actualizado ${esc(fmtStamp.format(new Date(stamp)))}`:""}${nNew?` · <b>${nNew}</b> nuevas desde tu última visita`:""}`;
-}
-let seed=1;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
-function spruce(x,g,h,cls){const w=h*.42;let p=`M${x} ${g-h}`;const t=4;for(let i=1;i<=t;i++){const y=g-h+h*i/t;p+=` L${x+w/2*i/t} ${y} L${x+w/2*i/t*.55} ${y}`}p+=` L${x+w/2} ${g}`;p+=` L${x-w/2} ${g}`;for(let i=t;i>=1;i--){const y=g-h+h*i/t;if(i<t)p+=` L${x-w/2*i/t*.55} ${y}`;p+=` L${x-w/2*i/t} ${y}`}return `<path class="${cls}" d="${p} Z"/>`}
-function drawPile(){
-  const s=$("#pile"),W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
-  const old=$("#fig .empty");if(old)old.remove();
-  const g=H-6;let out=`<defs><radialGradient id="endgrain" cx="42%" cy="38%" r="70%"><stop offset="0" style="stop-color:var(--lg1)"/><stop offset="1" style="stop-color:var(--lg2)"/></radialGradient></defs>`;
-  seed=11;for(let x=-10;x<W+30;x+=26+rnd()*22)out+=spruce(x,g,H*(.55+rnd()*.4),"t0");
-  seed=23;for(let x=4;x<W+30;x+=34+rnd()*26)out+=spruce(x,g,H*(.35+rnd()*.35),"t1");
-  const logs=items.filter(n=>inRegion(n)&&daysAgo(n.date)<=14).slice(0,90);
-  const n=logs.length;
-  if(n){
-    let best={d:0,R:1,b:n};
-    for(let R=1;R<=7;R++){const b=Math.ceil((n+R*(R-1)/2)/R);if(b<R)break;const d=Math.min((W-24)/(b+.3),(H*.82)/(1+(R-1)*.87),48);if(d>best.d+.5)best={d,R,b}}
-    const {d,R,b}=best;const r0=d/2;
-    const pw=b*d;const x0=Math.max(12,W-pw-Math.max(12,W*.04))+r0;
-    out+=`<ellipse cx="${x0-r0+pw/2}" cy="${g+2}" rx="${pw/2+d*.6}" ry="${Math.max(4,d*.14)}" fill="rgba(0,0,0,.28)"/>`;
-    const act=filtered().map(x=>x.id);const on=new Set(act);
-    let k=0;seed=97;
-    for(let row=0;row<R&&k<n;row++){
-      const cap=b-row;const left=n-k;const cnt=Math.min(cap,left);const off=(cap-cnt)*d/2;
-      for(let j=0;j<cnt;j++,k++){
-        const it=logs[k];const r=r0*(.86+rnd()*.12);const ox=(rnd()-.5)*r*.22,oy=(rnd()-.5)*r*.22;
-        const cx=x0+row*r0+off+j*d+(rnd()-.5)*d*.06;const cy=g-r0-row*d*.87;
-        const op=on.has(it.id)?1:.25;let rings="";for(let q=1;q<=4;q++){const f=1-q*.2;rings+=`<circle class="rg" cx="${(ox*(1-f)).toFixed(1)}" cy="${(oy*(1-f)).toFixed(1)}" r="${(r*f).toFixed(1)}"/>`}
-        out+=`<g class="log" tabindex="0" role="button" data-log="${esc(it.id)}" transform="translate(${cx.toFixed(1)} ${cy.toFixed(1)})" opacity="${op}"><title>${esc(it.headline)}</title><circle class="lf" r="${r.toFixed(1)}"/>${rings}<circle class="pt" cx="${ox.toFixed(1)}" cy="${oy.toFixed(1)}" r="${Math.max(1,r*.05).toFixed(1)}"/></g>`;
-      }
-    }
-  }
-  s.innerHTML=out;
-  if(!n&&loaded){const e=document.createElement("p");e.className="empty";e.textContent="Sin noticias de las últimas dos semanas en esta región.";$("#fig").append(e)}
-}
-function renderAll(){renderRegs();renderCats();renderFeed();renderPulse();renderStats();drawPile()}
-const pileObs=new ResizeObserver(()=>drawPile());pileObs.observe($("#pile"));
+function renderStats(){}
+function renderAll(){renderRegs();renderCats();renderFeed();renderPulse()}
 
 function jump(id){
   let list=filtered();let i=list.findIndex(x=>x.id===id);
@@ -297,7 +249,7 @@ document.addEventListener("click",e=>{
 document.addEventListener("keydown",e=>{const t=e.target.closest&&e.target.closest("[data-log]");if(t&&(e.key==="Enter"||e.key===" ")){e.preventDefault();jump(t.dataset.log)}});
 let qT;$("#q").addEventListener("input",e=>{clearTimeout(qT);qT=setTimeout(()=>{state.q=e.target.value.trim();state.shown=40;renderAll()},180)});
 
-function status(msg){if(!items.length){$("#feed").innerHTML=`<p class="note">${esc(msg)}</p>`}$("#stats").textContent=msg}
+function status(msg){if(!items.length){$("#feed").innerHTML=`<p class="note">${esc(msg)}</p>`}}
 renderRegs();renderCats();renderPulse();
 (async()=>{
   prevVisit=prefs.lastVisit;prefs.lastVisit=new Date().toISOString();savePrefs();
