@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Banksiana</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="description" content="Noticias del sector forestal y maderero de Suecia, España, Europa, Norteamérica y el mundo, reunidas y resumidas en español.">
+<meta property="og:title" content="Banksiana — noticias forestales">
+<meta property="og:description" content="El sector forestal y maderero, reunido y resumido en español. Se actualiza cada domingo.">
+<meta property="og:url" content="https://www.banksianaforestry.com/">
+<meta name="theme-color" content="#0f3d2c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* BRAND Banksiana, mark: a giant sequoia cut as a woodcut (ivory on spruce, brass ground line)
+   VOICE everyday work tool: a trade-press reader for a forestry student, dense and calm
+   IDEA a roadside timber pile (välta) drawn like an engraving: every log end is one story
+   PICTURE the last two weeks as stacked log ends in fine ivory line on spruce green, tone on tone; click a log to jump to its story
+   COLOUR spruce green band, white paper, ivory linework, one muted brass accent; category hues kept sober
+   TYPE Barlow Condensed 700 display (forest-road signage) + Barlow text
+   LAYOUT laptop: band with title row then full-width pile; sticky filters; feed + side column. phone: title, pile, filters, feed, side */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1512);--ink:light-dark(#14201a,#e6ede8);--muted:light-dark(#5a6a61,#9db0a5);--rule:light-dark(#e2e8e4,#24332b);--chip:light-dark(#f0f4f1,#17231d);--band:light-dark(#0f3d2c,#0a2a1f);--band2:light-dark(#0b3124,#071f17);--band3:light-dark(#165038,#0e3828);--paper:#f4f1e8;--mark:#9c7a3c;--lg1:light-dark(#21604a,#1a4d3a);--lg2:light-dark(#154632,#103426);--read:light-dark(#6f7d75,#7f9187)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
+.in{max-width:1240px;margin:0 auto;padding-inline:max(4vw,16px)}
+.band{background:var(--band);color:var(--paper)}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:16px 32px;align-items:end;padding-top:clamp(20px,3vw,36px)}
+h1{font:700 clamp(40px,6vw,56px)/1.05 "Barlow Condensed",sans-serif;letter-spacing:-.01em;margin:0}
+.brand{display:flex;align-items:flex-end;gap:clamp(10px,1.4vw,16px)}
+.mark{flex:none;height:clamp(66px,9vw,92px);width:auto;aspect-ratio:42/96.5;margin-bottom:.06em;overflow:visible}
+.mark .tk,.mark .cr{fill:var(--paper)}
+.mark .ct{fill:none;stroke:var(--band);stroke-width:1.5;stroke-linecap:round}
+.mark .bk{fill:none;stroke:var(--band);stroke-width:.8;stroke-linecap:round}
+.mark .gd{stroke:var(--mark);stroke-width:1.7;stroke-linecap:round}
+.sub{margin:6px 0 0;font-size:17px;color:#cfdcd3;max-width:60ch}
+.stats{margin:10px 0 0;font-size:14px;color:#a9c2b3;font-variant-numeric:tabular-nums}
+.stats b{color:var(--paper);font-weight:600}
+.search{display:flex;flex-direction:column;gap:6px}
+.search label{font-size:14px;color:#cfdcd3}
+.search input{width:100%;height:46px;border-radius:8px;border:1px solid #2f6a51;background:#f7f9f6;color:#14201a;font:16px Barlow,sans-serif;padding:0 14px}
+.fig{position:relative;height:clamp(150px,22vw,240px);margin-top:8px}
+.fig svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.fig .empty{position:absolute;left:0;bottom:24px;color:#a9c2b3;font-size:15px}
+.log{cursor:pointer;transition:opacity .25s}
+.lf{fill:url(#endgrain);stroke:#e6e1d2;stroke-width:1.3}
+.rg{fill:none;stroke:rgba(230,225,210,.3);stroke-width:.8}
+.pt{fill:rgba(230,225,210,.55)}
+.log:hover .lf,.log:focus .lf{stroke:#cfb47e;stroke-width:2.2}
+.log:focus{outline:none}
+.t0{fill:var(--band2)}
+.t1{fill:var(--band3);opacity:.7}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+.regs{display:flex;flex-wrap:wrap;gap:6px;padding-top:12px;align-items:center}
+.seg{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--rule);background:var(--bg);cursor:pointer;font-weight:600;font-size:15px}
+.seg[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.seg.sv{margin-left:auto}
+.seg .n{font-weight:500;opacity:.7;margin-left:4px;font-variant-numeric:tabular-nums}
+.cats{display:flex;gap:6px;padding:10px 0 12px;overflow-x:auto;scrollbar-width:thin}
+.chip{flex:none;display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 12px;border-radius:8px;border:1px solid transparent;background:var(--chip);cursor:pointer;font-size:14px;font-weight:500;white-space:nowrap}
+.chip i,.cat i{width:10px;height:10px;border-radius:50%;background:var(--c);flex:none}
+.chip[aria-pressed=true]{background:var(--bg);border-color:var(--c,var(--ink));box-shadow:inset 0 0 0 1px var(--c,var(--ink))}
+.chip .n{color:var(--muted);font-variant-numeric:tabular-nums}
+.main{display:grid;grid-template-columns:minmax(0,1fr) 350px;gap:40px;padding-top:8px;padding-bottom:64px}
+.day{font:700 22px/1.1 "Barlow Condensed",sans-serif;margin:28px 0 4px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.day span{font:500 14px Barlow,sans-serif;color:var(--muted);margin-left:8px}
+.item{padding:16px 0 18px;border-bottom:1px solid var(--rule);scroll-margin-top:190px}
+.item.flash{animation:fl 1.6s ease}
+@keyframes fl{0%{background:color-mix(in srgb,var(--mark) 22%,transparent)}100%{background:transparent}}
+.meta{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:14px;color:var(--muted);align-items:center}
+.cat{display:inline-flex;align-items:center;gap:6px;color:var(--ink);font-weight:600}
+.new{background:var(--mark);color:#fff;border-radius:4px;padding:0 6px;font-size:13px;font-weight:600}
+.item h3{font:600 20px/1.25 Barlow,sans-serif;margin:6px 0 2px;text-wrap:pretty}
+.item h3 a{text-decoration:none}
+.item h3 a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.item.read h3{color:var(--read);font-weight:500}
+.orig{margin:0;font-size:14px;color:var(--muted)}
+.sum{margin:6px 0 0;max-width:68ch}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.go,.save{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 12px;border-radius:8px;border:1px solid var(--rule);background:var(--bg);font-size:14px;font-weight:600;text-decoration:none;cursor:pointer}
+.go:hover,.save:hover{border-color:var(--ink)}
+.save svg{width:16px;height:16px}
+.save[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.save[aria-pressed=true] svg{fill:currentColor}
+.tags{margin-top:8px;font-size:13px;color:var(--muted)}
+.more{display:block;margin:24px auto 0;min-height:46px;padding:0 22px;border-radius:999px;border:1px solid var(--ink);background:var(--bg);font-weight:600;cursor:pointer}
+.note{padding:28px 0;color:var(--muted)}
+.note button{margin-top:10px}
+aside section{padding:20px 0;border-bottom:1px solid var(--rule)}
+aside h2{font:700 22px/1.1 "Barlow Condensed",sans-serif;margin:0 0 4px}
+aside p.s{margin:0 0 12px;font-size:14px;color:var(--muted)}
+.rows{display:grid;gap:4px}
+.row{display:grid;grid-template-columns:minmax(0,11.5em) minmax(0,1fr) 2.2em;gap:8px;align-items:center;font-size:14px;border:0;background:none;padding:4px 0;text-align:left;cursor:pointer;border-radius:4px}
+.row:hover .lbl{text-decoration:underline}
+.row .track{height:12px;background:var(--chip);border-radius:3px;overflow:hidden}
+.row .fill{height:100%;background:var(--c);border-radius:3px}
+.row .v{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.lbl{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.btn{min-height:44px;padding:0 16px;border-radius:8px;border:0;background:var(--band);color:var(--paper);font-weight:600;cursor:pointer}
+.btn:disabled{opacity:.6;cursor:wait}
+.src h3{font:600 15px Barlow,sans-serif;margin:12px 0 4px}
+.src ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px}
+.src a{color:var(--muted);text-underline-offset:2px}
+.src a:hover{color:var(--ink)}
+footer{font-size:13px;color:var(--muted);padding:0 0 32px}
+@media(min-width:1000px){.cats{flex-wrap:wrap;overflow:visible}}
+@media(max-width:980px){.main{grid-template-columns:minmax(0,1fr);gap:0}aside{border-top:2px solid var(--ink);margin-top:32px}}
+@media(max-width:700px){.top{grid-template-columns:minmax(0,1fr)}.regs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.regs::-webkit-scrollbar{display:none}.seg{flex:none;min-height:40px;padding:0 14px}.item h3{font-size:18px}.item{scroll-margin-top:170px}}
+@media(prefers-reduced-motion:reduce){.item.flash{animation:none}.log{transition:none}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="in">
+    <div class="top">
+      <div>
+        <h1 class="brand"><svg class="mark" viewBox="9 2.5 42 96.5" aria-hidden="true" focusable="false"><path class="tk" d="M28.9 14 C28.6 36 27.8 52 27 64 C26.4 74 25.4 82.4 24 87.2 C22.6 91.5 19.6 94.2 15.2 95.8 L44.8 95.8 C40.4 94.2 37.4 91.5 36 87.2 C34.6 82.4 33.6 74 33 64 C32.2 52 31.4 36 31.1 14 Z"/><g class="cr"><circle cx="30" cy="8.6" r="4.2"/><circle cx="27" cy="12.6" r="4.6"/><circle cx="33.2" cy="12.2" r="4.8"/><circle cx="30" cy="15.5" r="5"/><circle cx="24.6" cy="19.4" r="5.4"/><circle cx="35.6" cy="18.8" r="5.6"/><circle cx="30" cy="21.5" r="5.4"/><circle cx="21.8" cy="26.6" r="5.8"/><circle cx="38.4" cy="25.8" r="6"/><circle cx="29.6" cy="28" r="5.6"/><circle cx="25.2" cy="30.5" r="4.6"/><circle cx="19.6" cy="34.2" r="6"/><circle cx="40.6" cy="33.2" r="6.2"/><circle cx="30.4" cy="35.2" r="5.6"/><circle cx="35.4" cy="38.2" r="4.6"/><circle cx="18.6" cy="42" r="6.2"/><circle cx="41.4" cy="41" r="6"/><circle cx="29.6" cy="42.6" r="5.8"/><circle cx="24.2" cy="46" r="4.8"/><circle cx="19.4" cy="49.8" r="6"/><circle cx="40.6" cy="48.8" r="6.2"/><circle cx="30.4" cy="50" r="5.4"/><circle cx="35.6" cy="53.4" r="4.6"/><circle cx="21.6" cy="56.8" r="5.2"/><circle cx="39" cy="56.4" r="5.2"/><circle cx="30" cy="56.2" r="4.4"/><circle cx="15.6" cy="55" r="3.4"/><circle cx="45" cy="52.4" r="3.2"/></g><path class="ct" d="M11.5 31.2 C16 29.6 21.4 29.4 27.4 31.4M48.5 37 C44 35.2 38.6 35.1 32.8 37.2M10.5 46 C15.6 44.2 21 44 27 46.2M49 52.6 C44 50.8 38.6 50.8 32.9 52.8M12 22.8 C16.6 21.2 21.4 21.2 27.6 23.2M47.4 29.6 C43.6 28 38.8 28 32.6 30"/><path class="bk" d="M28.6 68C28.3 78 27.6 86 26 92.4M30 72.5V94.6M31.4 68C31.7 78 32.4 86 34 92.4M29.6 62V68.5M30.5 77V85"/><path class="gd" d="M11 97.4H49"/></svg><span>Banksiana</span></h1>
+        <p class="sub">El sector forestal y maderero de Suecia, España, Europa, Norteamérica y el mundo, reunido y resumido en español.</p>
+        <p class="stats" id="stats">Cargando noticias…</p>
+      </div>
+      <div class="search">
+        <label for="q">Buscar en titulares, resúmenes y fuentes</label>
+        <input id="q" type="search" placeholder="EUDR, Holmen, sågtimmer…" autocomplete="off">
+      </div>
+    </div>
+    <div class="fig" id="fig" aria-label="Pila de madera: cada tronco es una noticia de las últimas dos semanas"><svg id="pile" role="img"></svg></div>
+  </div>
+</header>
+
+<nav class="bar" aria-label="Filtros">
+  <div class="in">
+    <div class="regs" id="regs"></div>
+    <div class="cats" id="cats"></div>
+  </div>
+</nav>
+
+<div class="in main">
+  <main id="feed" aria-live="polite"><p class="note">Cargando noticias…</p></main>
+  <aside>
+    <section>
+      <h2>Pulso de la semana</h2>
+      <p class="s" id="pulseSub">Noticias de los últimos 7 días por categoría</p>
+      <div class="rows" id="pulse"></div>
+    </section>
+    <section class="src">
+      <h2>Fuentes que sigue Banksiana</h2>
+      <p class="s">Se revisan cada domingo; también puedes ir directamente.</p>
+      <h3>Suecia</h3>
+      <ul><li><a href="https://www.skogsstyrelsen.se/">Skogsstyrelsen</a></li><li><a href="https://www.skogsindustrierna.se/">Skogsindustrierna</a></li><li><a href="https://www.atl.nu/kategori/skog">ATL Skog</a></li><li><a href="https://www.skogsaktuellt.se/">Skogsaktuellt</a></li><li><a href="https://www.skogen.se/">Skogen</a></li><li><a href="https://www.papperochmassa.se/">Papper &amp; Massa</a></li><li><a href="https://www.skogforsk.se/english/news--media/">Skogforsk</a></li><li><a href="https://www.slu.se/en/news/">SLU</a></li></ul>
+      <h3>España</h3>
+      <ul><li><a href="https://www.madera-sostenible.com/">Madera Sostenible</a></li><li><a href="https://www.maderea.es/">Maderea</a></li><li><a href="https://www.selvicultor.net/">COSE</a></li><li><a href="https://www.forestales.net/">Colegio de Forestales</a></li><li><a href="https://www.aspapel.es/">Aspapel</a></li><li><a href="https://www.avebiom.org/">Avebiom</a></li><li><a href="https://xera.xunta.gal/">Xera (Galicia)</a></li><li><a href="https://www.miteco.gob.es/es/biodiversidad/temas/politica-forestal/">MITECO</a></li><li><a href="https://ence.es/">Ence</a></li></ul>
+      <h3>Europa</h3>
+      <ul><li><a href="https://www.globalwoodmarketsinfo.com/category/daily-news/">Global Wood Markets Info</a></li><li><a href="https://www.euwid-paper.com/news/">EUWID Pulp &amp; Paper</a></li><li><a href="https://forest.fi/">Forest.fi</a></li><li><a href="https://efi.int/">European Forest Institute</a></li><li><a href="https://www.european-foresters.eu/">UEF</a></li><li><a href="https://www.fern.org/">Fern</a></li></ul>
+      <h3>Norteamérica</h3>
+      <ul><li><a href="https://treefrogcreative.ca/news/">Tree Frog News</a></li><li><a href="https://madisonsreport.com/">Madison's Lumber Reporter</a></li><li><a href="https://www.woodbusiness.ca/">Wood Business</a></li><li><a href="https://www.pulpandpapercanada.com/">Pulp &amp; Paper Canada</a></li><li><a href="https://www.afandpa.org/news">AF&amp;PA</a></li><li><a href="https://www.fs.usda.gov/">US Forest Service</a></li></ul>
+      <h3>Global</h3>
+      <ul><li><a href="https://www.lesprom.com/en/news/">Lesprom</a></li><li><a href="https://woodcentral.com.au/">Wood Central</a></li><li><a href="https://news.mongabay.com/list/forests/">Mongabay</a></li><li><a href="https://www.carbonbrief.org/">Carbon Brief</a></li><li><a href="https://www.paperadvance.com/">Paper Advance</a></li><li><a href="https://www.fastmarkets.com/">Fastmarkets</a></li></ul>
+    </section>
+  </aside>
+</div>
+<footer class="in">Titulares originales enlazados a su fuente; resúmenes breves en español. Se añaden noticias nuevas cada domingo.</footer>
+
+<script>
+{
+const CATS=[["mercados","Mercados y precios","#a8643a"],["industria","Industria y empresas","#3d5a80"],["suministro","Abastecimiento y logística","#9a7b2f"],["politica","Política y regulación","#6b4f7a"],["silvicultura","Gestión forestal","#3f7d5a"],["riesgos","Salud forestal y riesgos","#9b3b3b"],["construccion","Construcción en madera","#7a5c45"],["bioeconomia","Bioeconomía y energía","#2f7a78"],["clima","Clima y biodiversidad","#7d4a5e"],["ciencia","Investigación y tecnología","#56657f"]];
+const CAT=Object.fromEntries(CATS.map(([k,l,c])=>[k,{l,c}]));
+const REGS=[["all","Todo"],["se","Suecia"],["es","España"],["eu","Europa"],["na","Norteamérica"],["gl","Global"]];
+const REG=Object.fromEntries(REGS);
+const LANG={gl:"gallego",ca:"catalán",sv:"sueco",en:"inglés",fi:"finés",es:"español",de:"alemán",fr:"francés",no:"noruego",pt:"portugués",da:"danés"};
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const norm=v=>String(v??"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
+const safeUrl=u=>typeof u==="string"&&u.startsWith("https://")?u:"";
+const BM='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>';
+const state={region:"all",cats:new Set(),q:"",saved:false,shown:40};
+let items=[],meta=null,prefs={saved:[],read:[],lastVisit:null},prevVisit=null,loaded=false;
+try{const s=JSON.parse(localStorage.getItem("skn-ui")||"{}");if(REG[s.region])state.region=s.region;(s.cats||[]).forEach(c=>CAT[c]&&state.cats.add(c))}catch(e){}
+try{const p=JSON.parse(localStorage.getItem("skn-prefs")||"null");if(p)prefs={saved:p.saved||[],read:p.read||[],lastVisit:p.lastVisit||null}}catch(e){}
+const saveUi=()=>{try{localStorage.setItem("skn-ui",JSON.stringify({region:state.region,cats:[...state.cats]}))}catch(e){}};
+function savePrefs(){try{localStorage.setItem("skn-prefs",JSON.stringify(prefs))}catch(e){}}
+const toDate=s=>{const [y,m,d]=String(s).split("-").map(Number);return new Date(y,(m||1)-1,d||1)};
+const today=new Date();today.setHours(0,0,0,0);
+const daysAgo=s=>Math.round((today-toDate(s))/864e5);
+const fmtDay=new Intl.DateTimeFormat("es-ES",{weekday:"long",day:"numeric",month:"long"});
+const fmtShort=new Intl.DateTimeFormat("es-ES",{day:"numeric",month:"short"});
+const fmtStamp=new Intl.DateTimeFormat("es-ES",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"});
+const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
+function inRegion(n){return state.region==="all"||n.region===state.region}
+function matchQ(n){if(!state.q)return true;const h=norm([n.headline,n.title,n.summary,n.source,(n.tags||[]).join(" ")].join(" "));return norm(state.q).split(/\s+/).filter(Boolean).every(w=>h.includes(w))}
+function base(){return items.filter(n=>inRegion(n)&&matchQ(n)&&(!state.saved||prefs.saved.includes(n.id)))}
+function filtered(){return base().filter(n=>!state.cats.size||state.cats.has(n.category))}
+
+function renderRegs(){
+  const counts={};items.forEach(n=>{counts[n.region]=(counts[n.region]||0)+1});
+  $("#regs").innerHTML=REGS.map(([k,l])=>`<button class="seg" type="button" data-r="${k}" aria-pressed="${state.region===k}">${l}<span class="n">${k==="all"?items.length:(counts[k]||0)}</span></button>`).join("")+`<button class="seg sv" type="button" id="svBtn" aria-pressed="${state.saved}">Guardadas<span class="n">${prefs.saved.filter(id=>items.some(n=>n.id===id)).length}</span></button>`;
+}
+function renderCats(){
+  const b=base(),cnt={};b.forEach(n=>{cnt[n.category]=(cnt[n.category]||0)+1});
+  $("#cats").innerHTML=`<button class="chip" type="button" data-c="" aria-pressed="${!state.cats.size}">Todas<span class="n">${b.length}</span></button>`+CATS.map(([k,l,c])=>`<button class="chip" type="button" data-c="${k}" style="--c:${c}" aria-pressed="${state.cats.has(k)}"><i></i>${l}<span class="n">${cnt[k]||0}</span></button>`).join("");
+}
+function itemHtml(n){
+  const c=CAT[n.category]||{l:"Otros",c:"#888"};const url=safeUrl(n.url);
+  const isNew=prevVisit&&n.added&&n.added>prevVisit;const saved=prefs.saved.includes(n.id);const read=prefs.read.includes(n.id);
+  const orig=n.title&&n.title!==n.headline?`<p class="orig" lang="${esc(n.lang||"")}">${esc(n.title)}${LANG[n.lang]&&n.lang!=="es"?" · "+LANG[n.lang]:""}</p>`:"";
+  return `<article class="item${read?" read":""}" id="it-${esc(n.id)}">
+<div class="meta"><span class="cat" style="--c:${c.c}"><i></i>${c.l}</span><span>${esc(REG[n.region]||"")}</span><span>${esc(n.source)}</span><time datetime="${esc(n.date)}">${fmtShort.format(toDate(n.date))}</time>${isNew?'<span class="new">Nuevo</span>':""}</div>
+<h3>${url?`<a href="${esc(url)}" target="_blank" rel="noopener" data-open="${esc(n.id)}">${esc(n.headline)}</a>`:esc(n.headline)}</h3>${orig}
+<p class="sum">${esc(n.summary)}</p>
+<div class="acts">${url?`<a class="go" href="${esc(url)}" target="_blank" rel="noopener" data-open="${esc(n.id)}">Leer en ${esc(n.source)} ↗</a>`:""}<button class="save" type="button" data-save="${esc(n.id)}" aria-pressed="${saved}">${BM}${saved?"Guardada":"Guardar"}</button></div></article>`;
+}
+function renderFeed(){
+  const f=$("#feed");
+  if(!loaded){return}
+  const list=filtered();
+  if(!items.length){f.innerHTML=`<p class="note">Todavía no hay noticias cargadas. La primera actualización automática las añadirá.</p>`;return}
+  if(!list.length){f.innerHTML=`<div class="note"><p>Nada coincide con estos filtros${state.q?` y la búsqueda «${esc(state.q)}»`:""}.</p><button class="more" type="button" id="reset">Quitar filtros</button></div>`;return}
+  let html="",last="";
+  list.slice(0,state.shown).forEach(n=>{
+    if(n.date!==last){last=n.date;const d=daysAgo(n.date);const lab=d===0?"Hoy":d===1?"Ayer":cap(fmtDay.format(toDate(n.date)));const k=list.filter(x=>x.date===n.date).length;html+=`<h2 class="day">${lab}<span>${k} ${k===1?"noticia":"noticias"}</span></h2>`}
+    html+=itemHtml(n);
+  });
+  if(list.length>state.shown)html+=`<button class="more" type="button" id="moreBtn">Mostrar ${Math.min(40,list.length-state.shown)} más de ${list.length-state.shown}</button>`;
+  f.innerHTML=html;
+}
+function renderPulse(){
+  const w=items.filter(n=>inRegion(n)&&daysAgo(n.date)<=7);const cnt={};w.forEach(n=>{cnt[n.category]=(cnt[n.category]||0)+1});
+  const max=Math.max(1,...Object.values(cnt));
+  $("#pulseSub").textContent=`${w.length} noticias de los últimos 7 días · ${REG[state.region]==="Todo"?"todas las regiones":REG[state.region]}`;
+  $("#pulse").innerHTML=CATS.filter(([k])=>cnt[k]).sort((a,b)=>cnt[b[0]]-cnt[a[0]]).map(([k,l,c])=>`<button class="row" type="button" data-c="${k}" style="--c:${c}"><span class="lbl">${l}</span><span class="track"><span class="fill" style="display:block;width:${(cnt[k]/max*100).toFixed(1)}%"></span></span><span class="v">${cnt[k]}</span></button>`).join("")||`<p class="s">Sin noticias esta semana en esta región.</p>`;
+}
+function renderStats(){
+  if(!loaded)return;
+  const srcs=new Set(items.map(n=>n.source)).size;
+  const stamp=meta&&meta.updatedAt?meta.updatedAt:items.reduce((m,n)=>n.added>m?n.added:m,"");
+  const nNew=prevVisit?items.filter(n=>n.added>prevVisit).length:0;
+  $("#stats").innerHTML=`<b>${items.length}</b> noticias · <b>${srcs}</b> fuentes${stamp?` · actualizado ${esc(fmtStamp.format(new Date(stamp)))}`:""}${nNew?` · <b>${nNew}</b> nuevas desde tu última visita`:""}`;
+}
+let seed=1;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+function spruce(x,g,h,cls){const w=h*.42;let p=`M${x} ${g-h}`;const t=4;for(let i=1;i<=t;i++){const y=g-h+h*i/t;p+=` L${x+w/2*i/t} ${y} L${x+w/2*i/t*.55} ${y}`}p+=` L${x+w/2} ${g}`;p+=` L${x-w/2} ${g}`;for(let i=t;i>=1;i--){const y=g-h+h*i/t;if(i<t)p+=` L${x-w/2*i/t*.55} ${y}`;p+=` L${x-w/2*i/t} ${y}`}return `<path class="${cls}" d="${p} Z"/>`}
+function drawPile(){
+  const s=$("#pile"),W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
+  const old=$("#fig .empty");if(old)old.remove();
+  const g=H-6;let out=`<defs><radialGradient id="endgrain" cx="42%" cy="38%" r="70%"><stop offset="0" style="stop-color:var(--lg1)"/><stop offset="1" style="stop-color:var(--lg2)"/></radialGradient></defs>`;
+  seed=11;for(let x=-10;x<W+30;x+=26+rnd()*22)out+=spruce(x,g,H*(.55+rnd()*.4),"t0");
+  seed=23;for(let x=4;x<W+30;x+=34+rnd()*26)out+=spruce(x,g,H*(.35+rnd()*.35),"t1");
+  const logs=items.filter(n=>inRegion(n)&&daysAgo(n.date)<=14).slice(0,90);
+  const n=logs.length;
+  if(n){
+    let best={d:0,R:1,b:n};
+    for(let R=1;R<=7;R++){const b=Math.ceil((n+R*(R-1)/2)/R);if(b<R)break;const d=Math.min((W-24)/(b+.3),(H*.82)/(1+(R-1)*.87),48);if(d>best.d+.5)best={d,R,b}}
+    const {d,R,b}=best;const r0=d/2;
+    const pw=b*d;const x0=Math.max(12,W-pw-Math.max(12,W*.04))+r0;
+    out+=`<ellipse cx="${x0-r0+pw/2}" cy="${g+2}" rx="${pw/2+d*.6}" ry="${Math.max(4,d*.14)}" fill="rgba(0,0,0,.28)"/>`;
+    const act=filtered().map(x=>x.id);const on=new Set(act);
+    let k=0;seed=97;
+    for(let row=0;row<R&&k<n;row++){
+      const cap=b-row;const left=n-k;const cnt=Math.min(cap,left);const off=(cap-cnt)*d/2;
+      for(let j=0;j<cnt;j++,k++){
+        const it=logs[k];const r=r0*(.86+rnd()*.12);const ox=(rnd()-.5)*r*.22,oy=(rnd()-.5)*r*.22;
+        const cx=x0+row*r0+off+j*d+(rnd()-.5)*d*.06;const cy=g-r0-row*d*.87;
+        const op=on.has(it.id)?1:.25;let rings="";for(let q=1;q<=4;q++){const f=1-q*.2;rings+=`<circle class="rg" cx="${(ox*(1-f)).toFixed(1)}" cy="${(oy*(1-f)).toFixed(1)}" r="${(r*f).toFixed(1)}"/>`}
+        out+=`<g class="log" tabindex="0" role="button" data-log="${esc(it.id)}" transform="translate(${cx.toFixed(1)} ${cy.toFixed(1)})" opacity="${op}"><title>${esc(it.headline)}</title><circle class="lf" r="${r.toFixed(1)}"/>${rings}<circle class="pt" cx="${ox.toFixed(1)}" cy="${oy.toFixed(1)}" r="${Math.max(1,r*.05).toFixed(1)}"/></g>`;
+      }
+    }
+  }
+  s.innerHTML=out;
+  if(!n&&loaded){const e=document.createElement("p");e.className="empty";e.textContent="Sin noticias de las últimas dos semanas en esta región.";$("#fig").append(e)}
+}
+function renderAll(){renderRegs();renderCats();renderFeed();renderPulse();renderStats();drawPile()}
+const pileObs=new ResizeObserver(()=>drawPile());pileObs.observe($("#pile"));
+
+function jump(id){
+  let list=filtered();let i=list.findIndex(x=>x.id===id);
+  if(i<0){state.cats.clear();state.q="";$("#q").value="";state.saved=false;saveUi();list=filtered();i=list.findIndex(x=>x.id===id)}
+  if(i<0)return;if(i>=state.shown)state.shown=i+10;renderAll();
+  const el=document.getElementById("it-"+id);if(!el)return;el.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"start"});el.classList.remove("flash");void el.offsetWidth;el.classList.add("flash");
+}
+document.addEventListener("click",e=>{
+  const t=e.target.closest("[data-r],[data-c],#svBtn,[data-save],[data-open],#moreBtn,#reset,[data-log]");if(!t)return;
+  if(t.dataset.r){state.region=t.dataset.r;state.shown=40;saveUi();renderAll();return}
+  if(t.id==="svBtn"){state.saved=!state.saved;state.shown=40;renderAll();return}
+  if(t.dataset.c!==undefined&&!t.dataset.save){const c=t.dataset.c;if(!c)state.cats.clear();else if(t.classList.contains("row")){state.cats=new Set([c])}else state.cats.has(c)?state.cats.delete(c):state.cats.add(c);state.shown=40;saveUi();renderAll();if(t.classList.contains("row"))$("#feed").scrollIntoView({block:"start"});return}
+  if(t.dataset.save){const id=t.dataset.save;const i=prefs.saved.indexOf(id);i<0?prefs.saved.push(id):prefs.saved.splice(i,1);savePrefs();const on=i<0;t.setAttribute("aria-pressed",on);t.innerHTML=BM+(on?"Guardada":"Guardar");renderRegs();if(state.saved)renderAll();return}
+  if(t.dataset.open){const id=t.dataset.open;if(!prefs.read.includes(id)){prefs.read.push(id);savePrefs()}t.closest(".item")?.classList.add("read");return}
+  if(t.id==="moreBtn"){state.shown+=40;renderFeed();return}
+  if(t.id==="reset"){state.cats.clear();state.q="";$("#q").value="";state.saved=false;saveUi();renderAll();return}
+  if(t.dataset.log){jump(t.dataset.log)}
+});
+document.addEventListener("keydown",e=>{const t=e.target.closest&&e.target.closest("[data-log]");if(t&&(e.key==="Enter"||e.key===" ")){e.preventDefault();jump(t.dataset.log)}});
+let qT;$("#q").addEventListener("input",e=>{clearTimeout(qT);qT=setTimeout(()=>{state.q=e.target.value.trim();state.shown=40;renderAll()},180)});
+
+function status(msg){if(!items.length){$("#feed").innerHTML=`<p class="note">${esc(msg)}</p>`}$("#stats").textContent=msg}
+renderRegs();renderCats();renderPulse();
+(async()=>{
+  prevVisit=prefs.lastVisit;prefs.lastVisit=new Date().toISOString();savePrefs();
+  try{
+    const r=await fetch("news.json",{cache:"no-cache"});if(!r.ok)throw new Error(r.status);
+    const d=await r.json();meta={updatedAt:d.updatedAt,count:d.count};
+    items=(Array.isArray(d.items)?d.items:[]).filter(n=>n&&n.id&&n.headline&&n.date).sort((a,b)=>b.date.localeCompare(a.date)||String(b.added||"").localeCompare(String(a.added||""))||a.id.localeCompare(b.id));
+    loaded=true;renderAll();renderStats();
+  }catch(e){loaded=true;status("No se pudieron cargar las noticias. Recarga la página en un momento.")}
+})();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,1907 @@
+{
+"updatedAt": "2026-11-29T13:30:00+01:00",
+"count": 109,
+"items": [
+{
+"id": "2026-11-27-atl-mellanskog-storm",
+"date": "2026-11-27",
+"region": "se",
+"category": "mercados",
+"source": "ATL",
+"lang": "sv",
+"url": "https://www.atl.nu/mellanskog-hojer-priserna-i-stormomradet",
+"title": "Nu vänder virkespriserna i stormområdet",
+"headline": "Mellanskog sube los precios de la madera en la zona de la tormenta Johannes",
+"summary": "Con la recogida de la madera derribada casi terminada, el excedente en la zona se reduce y Mellanskog eleva precios, con garantía de precio para parte de los contratos anteriores. Johannes tumbó unos 11 millones de m³.",
+"tags": [
+"Johannes",
+"Mellanskog",
+"precios"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-24-gwmi-pine-storm",
+"date": "2026-11-24",
+"region": "se",
+"category": "mercados",
+"source": "Global Wood Markets Info",
+"lang": "en",
+"url": "https://www.globalwoodmarketsinfo.com/swedish-forest-owners-see-higher-pine-log-prices-in-areas-hit-by-storm-johannes/",
+"title": "Swedish forest owners see higher pine log prices in areas hit by Storm Johannes",
+"headline": "Sube el precio de la troza de pino en las zonas afectadas por Johannes",
+"summary": "Los nuevos contratos suben 40 SEK/m³ la troza de pino en cinco áreas del centro de Suecia. Aun así, el precio base del pino clase 1 en Dalarna y Gästrikland (825 SEK/m³) queda un 21 % por debajo del de hace un año.",
+"tags": [
+"pino",
+"sågtimmer",
+"Dalarna"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-24-gwmi-swedish-sawmills",
+"date": "2026-11-24",
+"region": "se",
+"category": "industria",
+"source": "Global Wood Markets Info",
+"lang": "en",
+"url": "https://www.globalwoodmarketsinfo.com/swedish-sawmills-are-cutting-back-one-company-is-making-its-biggest-investment-yet/",
+"title": "Swedish sawmills are cutting back. One company is making its biggest investment yet",
+"headline": "Los aserraderos suecos recortan, pero una empresa familiar hace su mayor inversión",
+"summary": "Varios aserraderos han reducido producción por la débil construcción y el alto coste de la troza; mientras, una familia del oeste de Suecia compra una nueva línea de aserrío.",
+"tags": [
+"aserraderos",
+"inversión"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-03-svt-holmen-kroksjon",
+"date": "2026-11-03",
+"region": "se",
+"category": "industria",
+"source": "SVT Västerbotten",
+"lang": "sv",
+"url": "https://www.svt.se/nyheter/lokalt/vasterbotten/holmen-lagger-ner-sagverket-i-kroksjon-50-personer-varslas",
+"title": "Holmen lägger ner sågverket i Kroksjön – 50 personer varslas",
+"headline": "Holmen cierra el aserradero de Kroksjön y prevé 50 despidos",
+"summary": "Holmen pone fin al aserrado en Kroksjön, cerca de Skellefteå. La empresa lleva años recortando en todos sus aserraderos y describe el mercado de productos de madera como el peor en décadas.",
+"tags": [
+"Holmen",
+"cierre",
+"Skellefteå"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-02-processnet-holmen-virke",
+"date": "2026-11-02",
+"region": "se",
+"category": "suministro",
+"source": "Processnet",
+"lang": "sv",
+"url": "https://www.processnet.se/article/view/1254203/holmen_delar_upp_affarsomrade_tva_chefer_far_nytt_ansvar",
+"title": "Holmen delar upp affärsområde – två chefer får nytt ansvar",
+"headline": "Holmen separa el abastecimiento de madera de su área de negocio forestal",
+"summary": "Holmen divide su área de negocio Skog y pasa la compra y el suministro de madera (virkesförsörjning) a una unidad propia, más cerca de sus fábricas.",
+"tags": [
+"Holmen",
+"virkesförsörjning",
+"organización"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-12-np-skogsbarometern",
+"date": "2026-11-12",
+"region": "se",
+"category": "suministro",
+"source": "Nordiska Projekt",
+"lang": "sv",
+"url": "https://www.nordiskaprojekt.se/2026/11/12/trendbrott-i-skogsbruket-skogsagarnas-lonsamhetstro-viker-och-farre-planerar-avverkning/",
+"title": "Trendbrott i skogsbruket: skogsägarnas lönsamhetstro viker och färre planerar avverkning",
+"headline": "Skogsbarometern 2026: cae la confianza de los propietarios y menos planean cortas",
+"summary": "La rentabilidad percibida por los propietarios privados baja por primera vez en cuatro años y menos prevén cortar. Aun así, la mayoría espera que el precio de las fincas forestales suba (Ludvig & Co, Swedbank y Sparbankerna).",
+"tags": [
+"Skogsbarometern",
+"propietarios",
+"cortas"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-26-atl-hyggesfritt",
+"date": "2026-11-26",
+"region": "se",
+"category": "silvicultura",
+"source": "ATL",
+"lang": "sv",
+"url": "https://www.atl.nu/nar-passar-hyggesfritt-skogsbruk-och-nar-inte",
+"title": "Fyra av tio säger nej till hyggesfritt",
+"headline": "Cuatro de cada diez propietarios rechazan la silvicultura sin cortas a hecho",
+"summary": "En la pregunta de ATL dentro de la Skogsbarometern, la oposición a la silvicultura de cubierta continua fue mayor de lo esperado. Ludvig & Co recuerda que exige más planificación y conocimiento.",
+"tags": [
+"hyggesfritt",
+"cubierta continua"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-22-atl-nya-tradslag",
+"date": "2026-11-22",
+"region": "se",
+"category": "silvicultura",
+"source": "ATL",
+"lang": "sv",
+"url": "https://www.atl.nu/nya-tradslag-kan-ta-plats-i-svenska-blandskogar",
+"title": "Nya trädslag kan ta plats i svenska blandskogar",
+"headline": "Nuevas especies podrían entrar en los bosques mixtos suecos",
+"summary": "Jens Peter Skovsgaard (SLU Alnarp) propone usar más nogal, arce sicomoro, arce campestre y serbal torminal (tyskoxel) como opciones ante el cambio climático.",
+"tags": [
+"especies",
+"cambio climático",
+"SLU"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-18-atl-greenpeace-sca",
+"date": "2026-11-18",
+"region": "se",
+"category": "clima",
+"source": "ATL",
+"lang": "sv",
+"url": "https://www.atl.nu/greenpeace-anvander-kritiserat-skogsunderlag-i-kampanj-mot-sca",
+"title": "Kritiserade skogskartor används mot SCA",
+"headline": "Greenpeace usa mapas forestales cuestionados en su campaña contra SCA",
+"summary": "Skogsstyrelsen tuvo que revisar su informe de biodiversidad tras críticas internas, y Greenpeace emplea esos datos contra SCA e Ikea. El sector, LRF incluida, discute las conclusiones; la agencia defiende su cartografía.",
+"tags": [
+"SCA",
+"Greenpeace",
+"kontinuitetsskog"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-26-altinget-norra-kostnadstak",
+"date": "2026-11-26",
+"region": "se",
+"category": "politica",
+"source": "Altinget",
+"lang": "sv",
+"url": "https://altinget.se/artikel/svik-inte-loftet-till-skogsagarna",
+"title": "Svik inte löftet till skogsägarna",
+"headline": "Norra Skog: peligra el tope de costes de inventario prometido a los propietarios",
+"summary": "El Riksdag decidió que desde el 1 de enero un propietario no pague más del 3 % del valor de la parte afectada de su finca para documentar especies. Norra Skog advierte de que las reglas parecen inaplicables y pide al Gobierno corregirlas.",
+"tags": [
+"artskydd",
+"Norra Skog",
+"propiedad"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-26-sks-almsjuka",
+"date": "2026-11-26",
+"region": "se",
+"category": "riesgos",
+"source": "Skogsstyrelsen",
+"lang": "sv",
+"url": "https://www.skogsstyrelsen.se/nyhetslista/farre-almsjuka-trad-pa-gotland--trenden-bruten/",
+"title": "Färre almsjuka träd på Gotland – trenden bruten",
+"headline": "Menos olmos con grafiosis en Gotland: se rompe la tendencia",
+"summary": "El inventario de Skogsstyrelsen halló casi 18.500 olmos enfermos este año, unos 1.500 menos que en el récord de 2025, señal de que las medidas de control funcionan.",
+"tags": [
+"almsjuka",
+"Gotland",
+"sanidad"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-25-sks-trakasserier",
+"date": "2026-11-25",
+"region": "se",
+"category": "industria",
+"source": "Skogsstyrelsen",
+"lang": "sv",
+"url": "https://www.skogsstyrelsen.se/",
+"title": "Skogsbranschens fem löften ska stoppa trakasserierna",
+"headline": "31 actores del sector forestal sueco firman cinco compromisos contra el acoso",
+"summary": "Skogsstyrelsen y otras 30 organizaciones piden tolerancia cero frente al acoso sexual en una tribuna en Dagens Industri, con cinco promesas para acelerar el cambio del entorno laboral.",
+"tags": [
+"trabajo",
+"sector"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-11-ski-vagnat",
+"date": "2026-11-11",
+"region": "se",
+"category": "suministro",
+"source": "Skogsindustrierna",
+"lang": "sv",
+"url": "https://www.skogsindustrierna.se/",
+"title": "DEBATT: Staten måste ta ett större ansvar för Sveriges längsta vägnät",
+"headline": "Skogsindustrierna pide al Estado más responsabilidad sobre la red de caminos privados",
+"summary": "La patronal reclama que el Estado se implique más en la red viaria más extensa del país, los caminos privados y forestales por los que sale la madera.",
+"tags": [
+"caminos forestales",
+"logística"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-16-ski-energi",
+"date": "2026-11-16",
+"region": "se",
+"category": "politica",
+"source": "Skogsindustrierna",
+"lang": "sv",
+"url": "https://www.skogsindustrierna.se/",
+"title": "DEBATT: Det krävs stabila regler i energipolitiken",
+"headline": "Sindicatos y patronal piden reglas estables en la política energética sueca",
+"summary": "En SvD Debatt, representantes de la industria sostienen que Suecia necesita reglas de juego estables en energía para mantener su competitividad global.",
+"tags": [
+"energía",
+"competitividad"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-09-pom-sca-nygren",
+"date": "2026-11-09",
+"region": "se",
+"category": "industria",
+"source": "Papper & Massa",
+"lang": "sv",
+"url": "https://www.papperochmassa.se/20261109/6467/sca-utser-ny-chef-affarsomradet-containerboard-och-massa",
+"title": "SCA utser ny chef för affärsområdet Containerboard och Massa",
+"headline": "SCA nombra a Gustaf Nygren jefe de Containerboard y Celulosa",
+"summary": "Nygren entra además en la dirección del grupo. El CEO Ulf Larsson ve margen para optimizar producción y ventas en el área.",
+"tags": [
+"SCA",
+"celulosa"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-02-quartr-storaenso-q3",
+"date": "2026-11-02",
+"region": "se",
+"category": "industria",
+"source": "Quartr",
+"lang": "en",
+"url": "https://quartr.com/events/stora-enso-ste-q3-2026_3sWFCWIe",
+"title": "Stora Enso (STE) Q3 2026 earnings summary",
+"headline": "Stora Enso mejora su EBIT ajustado un 28 % y avanza la escisión de Bergslagets Skogar",
+"summary": "Ventas del tercer trimestre de 2.240 M€ (-2 %) y EBIT ajustado de 161 M€. La separación de los activos forestales suecos en Bergslagets Skogar se espera para el primer semestre de 2027.",
+"tags": [
+"Stora Enso",
+"Bergslagets Skogar",
+"resultados"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-27-holmen-skogsliv",
+"date": "2026-11-27",
+"region": "se",
+"category": "ciencia",
+"source": "Holmen",
+"lang": "sv",
+"url": "https://www.holmen.com/sv/skog/",
+"title": "Nu lanserar vi Skogsliv – din skog samlad på ett ställe",
+"headline": "Holmen lanza Skogsliv, una plataforma que reúne la información del bosque del propietario",
+"summary": "Holmen Skog, que compra más de 11 millones de m³ al año, presenta un servicio digital para que los propietarios tengan su bosque en un solo lugar.",
+"tags": [
+"digitalización",
+"propietarios"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-10-26-wc-holmen-sodra",
+"date": "2026-10-26",
+"region": "se",
+"category": "industria",
+"source": "Wood Central",
+"lang": "en",
+"url": "https://woodcentral.com.au/swedish-sawmills-holmen-sodra/",
+"title": "Swedish Sawmills Lose Less at Holmen and More at Södra",
+"headline": "Aserraderos suecos: Holmen pierde menos y Södra más en el tercer trimestre",
+"summary": "Las pérdidas de los aserraderos de Holmen bajaron a 23 MSEK, mientras las de Södra subieron a 256 MSEK. Södra explica que la madera más barata tarda en llegar a sus fábricas.",
+"tags": [
+"Holmen",
+"Södra",
+"resultados"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-10-05-sks-skogens-karta",
+"date": "2026-10-05",
+"region": "se",
+"category": "ciencia",
+"source": "Skogsstyrelsen",
+"lang": "sv",
+"url": "https://www.skogsstyrelsen.se/nyhetslista/premiar-skogens-karta-samlar-skogsbrukets-viktigaste-beslutsunderlag/",
+"title": "Premiär: Skogens karta samlar skogsbrukets viktigaste beslutsunderlag",
+"headline": "Skogens karta: un mapa digital reúne los datos clave para la gestión forestal",
+"summary": "Combina tres de las herramientas más usadas de Skogsstyrelsen: estimación de volúmenes, localización de hábitats y hallazgos arqueológicos, y riesgo de daños.",
+"tags": [
+"teledetección",
+"mapas",
+"planificación"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-10-01-sks-levande-skogar",
+"date": "2026-10-01",
+"region": "se",
+"category": "clima",
+"source": "Skogsstyrelsen",
+"lang": "sv",
+"url": "https://www.skogsstyrelsen.se/nyhetslista/miljomalet-for-skogen-brattom-med-insatser-som-vander-utvecklingen/",
+"title": "Miljömålet för skogen: Bråttom med insatser som vänder utvecklingen",
+"headline": "Objetivo ambiental Levande skogar: urgen medidas para revertir la tendencia",
+"summary": "La evaluación de Skogsstyrelsen concluye que se hacen esfuerzos, pero insuficientes, y propone entre otras cosas proteger más bosques de alto valor natural.",
+"tags": [
+"biodiversidad",
+"Levande skogar"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-09-22-sks-avverkning-prognos",
+"date": "2026-09-22",
+"region": "se",
+"category": "suministro",
+"source": "Skogsstyrelsen",
+"lang": "sv",
+"url": "https://via.tt.se/pressmeddelande/4556934/prognos-2026-avverkningen-minskar-till-historiskt-lag-niva",
+"title": "Prognos 2026: avverkningen minskar till historiskt låg nivå",
+"headline": "Previsión 2026: las cortas en Suecia caen a un nivel históricamente bajo",
+"summary": "Skogsstyrelsen atribuye la reducción a cambios en el abastecimiento de madera y en la demanda de materia prima de la industria.",
+"tags": [
+"cortas",
+"estadística"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-09-16-av-eltimmerbil",
+"date": "2026-09-16",
+"region": "se",
+"category": "suministro",
+"source": "Anläggningsvärlden",
+"lang": "sv",
+"url": "https://anlaggningsvarlden.se/westan-logistik-forst-ut-med-volvos-nya-eldrivna-skogsbil/",
+"title": "Westan Logistik först ut med Volvos nya eldrivna skogsbil",
+"headline": "Primer camión maderero eléctrico de serie de Volvo, para Holmen en Hälsingland",
+"summary": "Un Volvo FH Electric 6×4 con 540 kWh y grúa propia transporta madera para Holmen Skog en la zona de Hudiksvall y Ljusdal.",
+"tags": [
+"transporte",
+"electrificación",
+"Holmen"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-27-gwmi-mm-schaffer",
+"date": "2026-11-27",
+"region": "eu",
+"category": "industria",
+"source": "Global Wood Markets Info",
+"lang": "en",
+"url": "https://www.globalwoodmarketsinfo.com/mayr-melnhof-holz-agrees-to-buy-schaffer-sawmill-and-plans-to-restore-second-shift/",
+"title": "Mayr-Melnhof Holz agrees to buy Schaffer sawmill and plans to restore second shift",
+"headline": "Mayr-Melnhof Holz comprará el aserradero Schaffer y recuperará el segundo turno",
+"summary": "El grupo austriaco acuerda adquirir el aserradero y planea restablecer un segundo turno de producción.",
+"tags": [
+"Austria",
+"adquisición",
+"aserraderos"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-24-gwmi-cei-bois",
+"date": "2026-11-24",
+"region": "eu",
+"category": "politica",
+"source": "Global Wood Markets Info",
+"lang": "en",
+"url": "https://www.globalwoodmarketsinfo.com/cei-bois-to-put-wood-supply-and-the-combined-impact-of-eu-rules-on-its-2027-agenda/",
+"title": "CEI-Bois to put wood supply and the combined impact of EU rules on its 2027 agenda",
+"headline": "CEI-Bois centrará su agenda de 2027 en el suministro de madera y el peso acumulado de las normas UE",
+"summary": "La confederación europea de industrias de la madera pondrá en primer plano la disponibilidad de madera y el efecto conjunto de la regulación europea.",
+"tags": [
+"CEI-Bois",
+"suministro",
+"UE"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-24-gwmi-german-nrl",
+"date": "2026-11-24",
+"region": "eu",
+"category": "politica",
+"source": "Global Wood Markets Info",
+"lang": "en",
+"url": "https://www.globalwoodmarketsinfo.com/german-sawmills-press-berlin-to-protect-log-supplies-in-eu-nature-restoration-plan/",
+"title": "German sawmills press Berlin to protect log supplies in EU nature restoration plan",
+"headline": "Los aserraderos alemanes piden a Berlín proteger el suministro de trozas en el plan de restauración",
+"summary": "El sector teme que el plan nacional bajo la Ley de Restauración de la Naturaleza reduzca la madera disponible.",
+"tags": [
+"Alemania",
+"Nature Restoration Law"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-24-gwmi-market-pulse",
+"date": "2026-11-24",
+"region": "eu",
+"category": "mercados",
+"source": "Global Wood Markets Info",
+"lang": "en",
+"url": "https://www.globalwoodmarketsinfo.com/gwmi-market-pulse-november-2026-the-gap-between-moving-timber-and-making-money-in-europe/",
+"title": "GWMI Market Pulse – November 2026: The gap between moving timber and making money in Europe",
+"headline": "Market Pulse de noviembre: mover madera no es lo mismo que ganar dinero en Europa",
+"summary": "Análisis mensual del mercado europeo: volúmenes que se mueven frente a márgenes que no acompañan.",
+"tags": [
+"análisis",
+"márgenes"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-24-gwmi-eu-exports-us",
+"date": "2026-11-24",
+"region": "eu",
+"category": "mercados",
+"source": "Global Wood Markets Info",
+"lang": "en",
+"url": "https://www.globalwoodmarketsinfo.com/eu-softwood-lumber-exports-to-the-us-fall-32/",
+"title": "EU softwood lumber exports to the US fall 32%",
+"headline": "Las exportaciones de madera aserrada de coníferas de la UE a EE. UU. caen un 32 %",
+"summary": "Fuerte retroceso de uno de los mercados que había compensado la debilidad europea.",
+"tags": [
+"exportación",
+"EE. UU.",
+"aserrada"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-24-gwmi-upm-datacenter",
+"date": "2026-11-24",
+"region": "eu",
+"category": "industria",
+"source": "Global Wood Markets Info",
+"lang": "en",
+"url": "https://www.globalwoodmarketsinfo.com/upm-enters-the-data-center-race-with-a-250-mw-permit/",
+"title": "UPM enters the data center race with a 250 MW permit",
+"headline": "UPM entra en la carrera de los centros de datos con un permiso de 250 MW",
+"summary": "La finlandesa obtiene un permiso de 250 MW para un proyecto de centro de datos.",
+"tags": [
+"UPM",
+"diversificación",
+"energía"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-24-gwmi-unilin",
+"date": "2026-11-24",
+"region": "eu",
+"category": "industria",
+"source": "Global Wood Markets Info",
+"lang": "en",
+"url": "https://www.globalwoodmarketsinfo.com/unilin-plans-to-spend-more-than-e100m-to-cut-energy-use-at-belgian-particleboard-mill/",
+"title": "Unilin plans to spend more than €100m to cut energy use at Belgian particleboard mill",
+"headline": "Unilin invertirá más de 100 M€ para reducir la energía en su fábrica belga de tableros",
+"summary": "Inversión en eficiencia energética en una planta de tablero de partículas.",
+"tags": [
+"tableros",
+"Bélgica",
+"energía"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-24-gwmi-sneck",
+"date": "2026-11-24",
+"region": "eu",
+"category": "mercados",
+"source": "Global Wood Markets Info",
+"lang": "en",
+"url": "https://www.globalwoodmarketsinfo.com/gwmi-interviews-eos-president-mr-tommi-sneck-on-europes-sawmill-industry-outlook/",
+"title": "GWMI Interviews: EOS President Mr. Tommi Sneck on Europe's sawmill industry outlook",
+"headline": "Entrevista: Tommi Sneck (EOS) sobre las perspectivas de los aserraderos europeos",
+"summary": "El presidente de la Organización Europea de Aserraderos repasa demanda, costes y suministro.",
+"tags": [
+"EOS",
+"aserraderos",
+"perspectivas"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-12-gwmi-german-logs",
+"date": "2026-11-12",
+"region": "eu",
+"category": "mercados",
+"source": "Global Wood Markets Info",
+"lang": "en",
+"url": "https://www.globalwoodmarketsinfo.com/german-log-prices-begin-to-fall-as-sawmills-cut-purchases-and-demand-stays-weak/",
+"title": "German log prices begin to fall as sawmills cut purchases and demand stays weak",
+"headline": "Los precios de la troza en Alemania empiezan a bajar",
+"summary": "Los aserraderos reducen compras ante una demanda que sigue débil.",
+"tags": [
+"Alemania",
+"troza",
+"precios"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-10-gwmi-estonia",
+"date": "2026-11-10",
+"region": "eu",
+"category": "mercados",
+"source": "Global Wood Markets Info",
+"lang": "en",
+"url": "https://www.globalwoodmarketsinfo.com/estonian-log-prices-spruce-near-e110-m%c2%b3-as-birch-retreats/",
+"title": "Estonian log prices: spruce near €110/m³ as birch retreats",
+"headline": "Estonia: la troza de pícea ronda los 110 €/m³ mientras el abedul retrocede",
+"summary": "Referencia de precios del Báltico, mercado vecino del sueco.",
+"tags": [
+"Estonia",
+"pícea",
+"abedul"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-17-gwmi-west-fraser",
+"date": "2026-11-17",
+"region": "eu",
+"category": "industria",
+"source": "Global Wood Markets Info",
+"lang": "en",
+"url": "https://www.globalwoodmarketsinfo.com/west-fraser-to-enter-european-sawmill-market/",
+"title": "West Fraser to enter European sawmill market",
+"headline": "La canadiense West Fraser entrará en el mercado europeo de aserraderos",
+"summary": "Uno de los mayores productores norteamericanos de madera aserrada da el salto a Europa.",
+"tags": [
+"West Fraser",
+"aserraderos"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-11-gwmi-stora-ce",
+"date": "2026-11-11",
+"region": "eu",
+"category": "industria",
+"source": "Global Wood Markets Info",
+"lang": "en",
+"url": "https://www.globalwoodmarketsinfo.com/stora-enso-decides-to-keep-its-central-european-sawmill-business/",
+"title": "Stora Enso decides to keep its Central European sawmill business",
+"headline": "Stora Enso decide mantener sus aserraderos de Centroeuropa",
+"summary": "Cierra la revisión estratégica iniciada en noviembre de 2025 sin vender el negocio.",
+"tags": [
+"Stora Enso",
+"aserraderos"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-17-gwmi-metsa-ceo",
+"date": "2026-11-17",
+"region": "eu",
+"category": "industria",
+"source": "Global Wood Markets Info",
+"lang": "en",
+"url": "https://www.globalwoodmarketsinfo.com/metsa-ceo-traditional-wood-products-still-have-a-future/",
+"title": "Metsä CEO: Traditional wood products still have a future",
+"headline": "CEO de Metsä: los productos de madera tradicionales siguen teniendo futuro",
+"summary": "El grupo cooperativo finlandés defiende el papel de la madera aserrada y los productos clásicos.",
+"tags": [
+"Metsä",
+"Finlandia"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-17-gwmi-france-pulp",
+"date": "2026-11-17",
+"region": "eu",
+"category": "suministro",
+"source": "Global Wood Markets Info",
+"lang": "en",
+"url": "https://www.globalwoodmarketsinfo.com/frances-pulp-mill-crisis-reaches-deeper-into-the-timber-industry/",
+"title": "France's pulp mill crisis reaches deeper into the timber industry",
+"headline": "La crisis de la celulosa en Francia golpea más a fondo a la industria maderera",
+"summary": "Los problemas de las fábricas de celulosa se extienden al resto de la cadena maderera francesa.",
+"tags": [
+"Francia",
+"celulosa",
+"subproductos"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-17-pita-saint-gaudens",
+"date": "2026-11-17",
+"region": "eu",
+"category": "industria",
+"source": "PITA",
+"lang": "en",
+"url": "https://www.pita.org.uk/what-we-do/news-services",
+"title": "Fibre Excellence Saint-Gaudens Pulp Mill to close",
+"headline": "Cierra la fábrica de celulosa de Fibre Excellence en Saint-Gaudens",
+"summary": "Fibre Excellence operaba este año dos fábricas en Francia, Saint-Gaudens y Tarascon; ahora cierra la del suroeste.",
+"tags": [
+"Francia",
+"celulosa",
+"cierre"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-11-gwmi-koskisen",
+"date": "2026-11-11",
+"region": "eu",
+"category": "industria",
+"source": "Global Wood Markets Info",
+"lang": "en",
+"url": "https://www.globalwoodmarketsinfo.com/koskisen-to-plan-restructuring-as-higher-sales-fail-to-lift-earnings/",
+"title": "Koskisen to plan restructuring as higher sales fail to lift earnings",
+"headline": "Koskisen vende más madera pero gana menos y planea reestructurarse",
+"summary": "El fabricante finlandés de aserrado y tableros afronta una reestructuración tras su fase de inversiones.",
+"tags": [
+"Finlandia",
+"resultados"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-13-gwmi-dieffenbacher",
+"date": "2026-11-13",
+"region": "eu",
+"category": "industria",
+"source": "Global Wood Markets Info",
+"lang": "en",
+"url": "https://www.globalwoodmarketsinfo.com/dieffenbacher-maschinenfabrik-in-zaisenhausen-files-for-insolvency/",
+"title": "Dieffenbacher Maschinenfabrik in Zaisenhausen files for insolvency",
+"headline": "Dieffenbacher, fabricante alemán de prensas para tableros, se declara en insolvencia",
+"summary": "La filial de Zaisenhausen del proveedor de líneas de tableros solicita la insolvencia.",
+"tags": [
+"maquinaria",
+"Alemania"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-13-gwmi-holzkongress",
+"date": "2026-11-13",
+"region": "eu",
+"category": "mercados",
+"source": "Global Wood Markets Info",
+"lang": "en",
+"url": "https://www.globalwoodmarketsinfo.com/german-timber-congress-puts-falling-output-housing-policy-and-wood-supply-at-center-of-debate/",
+"title": "German Timber Congress puts falling output, housing policy and wood supply at center of debate",
+"headline": "El Congreso Alemán de la Madera debate la caída de producción, la vivienda y el suministro",
+"summary": "Producción a la baja, política de vivienda y disponibilidad de madera centraron el encuentro.",
+"tags": [
+"Alemania",
+"suministro",
+"vivienda"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-13-gwmi-austria",
+"date": "2026-11-13",
+"region": "eu",
+"category": "industria",
+"source": "Global Wood Markets Info",
+"lang": "en",
+"url": "https://www.globalwoodmarketsinfo.com/higher-sales-fail-to-lift-profits-across-austrias-timber-giants/",
+"title": "Higher sales fail to lift profits across Austria's timber giants",
+"headline": "Más ventas pero no más beneficio para los gigantes madereros austriacos",
+"summary": "Los grandes grupos austriacos facturan más sin trasladarlo a los márgenes.",
+"tags": [
+"Austria",
+"resultados"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-16-gwmi-construction",
+"date": "2026-11-16",
+"region": "eu",
+"category": "construccion",
+"source": "Global Wood Markets Info",
+"lang": "en",
+"url": "https://www.globalwoodmarketsinfo.com/germany-moves-towards-recovery-as-europes-largest-construction-markets-diverge/",
+"title": "Germany moves towards recovery as Europe's largest construction markets diverge",
+"headline": "Alemania apunta a la recuperación mientras divergen los grandes mercados de construcción",
+"summary": "La construcción, principal motor de la demanda de madera aserrada, evoluciona de forma desigual en Europa.",
+"tags": [
+"construcción",
+"demanda"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-16-gwmi-metsa-uk",
+"date": "2026-11-16",
+"region": "eu",
+"category": "industria",
+"source": "Global Wood Markets Info",
+"lang": "en",
+"url": "https://www.globalwoodmarketsinfo.com/strategic-review-at-metsa-wood-uk-after-job-cuts/",
+"title": "Strategic review at Metsä Wood UK after job cuts",
+"headline": "Revisión estratégica en Metsä Wood UK tras recortes de empleo",
+"summary": "La filial británica de distribución de Metsä Wood estudia su futuro.",
+"tags": [
+"Metsä",
+"Reino Unido"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-09-gwmi-imm",
+"date": "2026-11-09",
+"region": "eu",
+"category": "industria",
+"source": "Global Wood Markets Info",
+"lang": "en",
+"url": "https://www.globalwoodmarketsinfo.com/imm-cologne-2027-cancelled-as-weak-furniture-demand-limits-exhibitor-support/",
+"title": "imm cologne 2027 cancelled as weak furniture demand limits exhibitor support",
+"headline": "Cancelada la feria del mueble imm cologne 2027",
+"summary": "La débil demanda de muebles redujo el apoyo de los expositores.",
+"tags": [
+"mueble",
+"ferias"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-16-gwmi-swiss-eudr",
+"date": "2026-11-16",
+"region": "eu",
+"category": "politica",
+"source": "Global Wood Markets Info",
+"lang": "en",
+"url": "https://www.globalwoodmarketsinfo.com/swiss-wood-association-says-eudr-discriminates-against-exporters/",
+"title": "Swiss wood association says EUDR discriminates against exporters",
+"headline": "La asociación suiza de la madera denuncia que la EUDR discrimina a sus exportadores",
+"summary": "Suiza, fuera de la UE, ve desventajas para su madera con la entrada en aplicación de la EUDR.",
+"tags": [
+"EUDR",
+"Suiza"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-23-gwmi-pellets",
+"date": "2026-11-23",
+"region": "eu",
+"category": "bioeconomia",
+"source": "Global Wood Markets Info",
+"lang": "en",
+"url": "https://www.globalwoodmarketsinfo.com/european-pellet-prices-steady-as-retailers-cut-offers/",
+"title": "European pellet prices steady as retailers cut offers",
+"headline": "Precios del pellet estables en Europa mientras los minoristas recortan ofertas",
+"summary": "Inicio de la temporada de calefacción con precios contenidos.",
+"tags": [
+"pellets",
+"bioenergía"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-27-euwid-upm-sappi",
+"date": "2026-11-27",
+"region": "eu",
+"category": "industria",
+"source": "EUWID Pulp & Paper",
+"lang": "en",
+"url": "https://www.euwid-paper.com/news/companies/upm-and-sappis-graphic-paper-joint-venture-at-risk-of-being-blocked-by-eu-271126/",
+"title": "UPM and Sappi's graphic paper joint venture at risk of being blocked by EU",
+"headline": "La empresa conjunta de papel gráfico de UPM y Sappi, en riesgo de veto en Bruselas",
+"summary": "UPM considera improbable que la autoridad de competencia recomiende aprobarla pese a los remedios propuestos.",
+"tags": [
+"UPM",
+"Sappi",
+"competencia"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-27-euwid-ds-smith",
+"date": "2026-11-27",
+"region": "eu",
+"category": "industria",
+"source": "EUWID Pulp & Paper",
+"lang": "en",
+"url": "https://www.euwid-paper.com/news/companies/ds-smith-proceeds-with-packaging-plant-closures-in-germany/",
+"title": "DS Smith proceeds with packaging plant closures in Germany",
+"headline": "DS Smith avanza en el cierre de plantas de embalaje en Alemania",
+"summary": "Cuatro de las cinco plantas alemanas previstas ya han dejado de operar; los cierres comenzaron en agosto.",
+"tags": [
+"embalaje",
+"Alemania"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-27-euwid-ets-uk",
+"date": "2026-11-27",
+"region": "eu",
+"category": "politica",
+"source": "EUWID Pulp & Paper",
+"lang": "en",
+"url": "https://www.euwid-paper.com/news/markets/eu-and-uk-plan-to-link-emissions-trading-systems-from-2028-251126/",
+"title": "EU and UK plan to link emissions trading systems from 2028",
+"headline": "La UE y Reino Unido vincularán sus mercados de emisiones desde 2028",
+"summary": "Ambos han acordado enlazar sus ETS; Reino Unido prevé además una consulta en 2027 sobre alinear normas de envases.",
+"tags": [
+"ETS",
+"carbono"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-26-euwid-price-hikes",
+"date": "2026-11-26",
+"region": "eu",
+"category": "mercados",
+"source": "EUWID Pulp & Paper",
+"lang": "en",
+"url": "https://www.euwid-paper.com/news/",
+"title": "Sappi, Burgo, Navigator and Sofidel announce price increases",
+"headline": "Ola de subidas de precios del papel en Europa para 2027",
+"summary": "Sappi Europe sube un 10–12 % el papel gráfico desde enero; Burgo hasta un 10 %; Navigator y Sofidel suben el tisú. Las papeleras intentan trasladar costes.",
+"tags": [
+"papel",
+"precios",
+"tisú"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-24-euwid-norske-pm6",
+"date": "2026-11-24",
+"region": "eu",
+"category": "industria",
+"source": "EUWID Pulp & Paper",
+"lang": "en",
+"url": "https://www.euwid-paper.com/news/companies/norske-skog-and-valmet-sign-first-contract-for-pm-6-project-at-saugbrugs-mill-241126/",
+"title": "Norske Skog and Valmet sign first contract for PM 6 project at Saugbrugs mill",
+"headline": "Norske Skog y Valmet firman el primer contrato del proyecto PM 6 en Saugbrugs",
+"summary": "Valmet será el proveedor tecnológico de la nueva máquina en la fábrica noruega.",
+"tags": [
+"Noruega",
+"Valmet",
+"papel"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-24-euwid-kammerer",
+"date": "2026-11-24",
+"region": "eu",
+"category": "industria",
+"source": "EUWID Pulp & Paper",
+"lang": "en",
+"url": "https://www.euwid-paper.com/news/companies/kaemmerer-spezialpapiere-and-kaemmerer-paper-face-insolvency-241126/",
+"title": "Kämmerer Spezialpapiere and Kämmerer Paper face insolvency",
+"headline": "Las papeleras alemanas Kämmerer entran en insolvencia",
+"summary": "Kämmerer Spezialpapiere, Kämmerer Paper y Kämmerer Energie inician un procedimiento preliminar en autogestión.",
+"tags": [
+"Alemania",
+"papel",
+"insolvencia"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-23-euwid-ip-spinoff",
+"date": "2026-11-23",
+"region": "eu",
+"category": "industria",
+"source": "EUWID Pulp & Paper",
+"lang": "en",
+"url": "https://www.euwid-paper.com/news/companies/international-paper-approves-spin-off-of-emea-packaging-business-for-7-december-231126/",
+"title": "International Paper approves spin-off of EMEA packaging business for 7 December",
+"headline": "International Paper escindirá su negocio de embalaje en EMEA el 7 de diciembre",
+"summary": "La operación está sujeta a aprobaciones regulatorias y otras condiciones.",
+"tags": [
+"International Paper",
+"embalaje"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-20-euwid-mm",
+"date": "2026-11-20",
+"region": "eu",
+"category": "industria",
+"source": "EUWID Pulp & Paper",
+"lang": "en",
+"url": "https://www.euwid-paper.com/news/companies/mm-expects-impairment-of-up-to-eur300m-in-board-paper-division-201126/",
+"title": "MM expects impairment of up to €300m in Board & Paper division",
+"headline": "MM prevé un deterioro de hasta 300 M€ en su división de cartón y papel",
+"summary": "El grupo austriaco Mayr-Melnhof ajusta el valor de su negocio de cartón.",
+"tags": [
+"cartón",
+"Austria"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-25-forestfi-metsola",
+"date": "2026-11-25",
+"region": "eu",
+"category": "bioeconomia",
+"source": "Forest.fi",
+"lang": "en",
+"url": "https://forest.fi/article/parliament-president-metsola-more-funding-for-research-and-innovation-needed-to-strengthen-europes-bioeconomy-and-autonomy/",
+"title": "Parliament President Metsola: More funding for research and innovation needed to strengthen Europe's bioeconomy and autonomy",
+"headline": "Metsola pide más fondos de I+D para reforzar la bioeconomía y la autonomía europeas",
+"summary": "En Estrasburgo, la presidenta del Parlamento Europeo defendió el peso de las industrias de base biológica en la competitividad de la UE.",
+"tags": [
+"bioeconomía",
+"UE",
+"I+D"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-18-forestfi-ai-propagation",
+"date": "2026-11-18",
+"region": "eu",
+"category": "ciencia",
+"source": "Forest.fi",
+"lang": "en",
+"url": "https://forest.fi/article/can-ai-and-robotics-unlock-large-scale-propagation-of-elite-forest-trees/",
+"title": "Can AI and robotics unlock large-scale propagation of elite forest trees?",
+"headline": "¿Pueden la IA y la robótica escalar la propagación de árboles forestales mejorados?",
+"summary": "Reportaje con Lauka Biotech sobre la propagación masiva de material genético de élite.",
+"tags": [
+"mejora genética",
+"IA",
+"viveros"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-12-forestfi-wood-award",
+"date": "2026-11-12",
+"region": "eu",
+"category": "construccion",
+"source": "Forest.fi",
+"lang": "en",
+"url": "https://forest.fi/article/versola-wins-the-2026-wood-award/",
+"title": "Versola wins the 2026 Wood Award",
+"headline": "Versola gana el Premio de la Madera 2026 de Finlandia",
+"summary": "Un edificio de oficinas flexible en madera, elogiado por su relación con el entorno y la comunidad local.",
+"tags": [
+"Finlandia",
+"arquitectura"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-10-08-forestfi-drones-boron",
+"date": "2026-10-08",
+"region": "eu",
+"category": "ciencia",
+"source": "Forest.fi",
+"lang": "en",
+"url": "https://forest.fi/article/drones-are-changing-forest-fertilisation-boron-fertilisation-is-on-the-rise/",
+"title": "Drones are changing forest fertilisation – boron fertilisation is on the rise",
+"headline": "Los drones cambian la fertilización forestal y crece el abonado con boro",
+"summary": "En Finlandia, los drones abren paso a fertilizaciones más precisas y localizadas.",
+"tags": [
+"drones",
+"fertilización"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-10-15-forestfi-biodiversity",
+"date": "2026-10-15",
+"region": "eu",
+"category": "clima",
+"source": "Forest.fi",
+"lang": "en",
+"url": "https://forest.fi/article/seeing-beyond-the-trees-new-ways-to-measure-forest-biodiversity/",
+"title": "Seeing beyond the trees: New ways to measure forest biodiversity",
+"headline": "Nuevas formas de medir la biodiversidad forestal",
+"summary": "Métodos de campo y tecnológicos para cuantificar la biodiversidad más allá de los árboles.",
+"tags": [
+"biodiversidad",
+"inventario"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-26-polygon-eudr-germany",
+"date": "2026-11-26",
+"region": "eu",
+"category": "politica",
+"source": "Polygon One",
+"lang": "en",
+"url": "https://polygon-one.com/en/eudr-current-status",
+"title": "EUDR current status: delay, latest news and deadlines",
+"headline": "Alemania presiona para aliviar la EUDR en regiones sin riesgo de deforestación",
+"summary": "El Bundestag aprobó el 12 de noviembre una iniciativa y el Bundesrat pidió el 20 al Gobierno que busque en la UE un cambio para productores sin riesgo. A 26 de noviembre no hay propuesta de la Comisión.",
+"tags": [
+"EUDR",
+"Alemania"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-11-maersk-eudr",
+"date": "2026-11-11",
+"region": "eu",
+"category": "politica",
+"source": "Maersk",
+"lang": "en",
+"url": "https://www.maersk.com/news/articles/2026/11/11/eu-deforestation-regulation-eudr-customer-guide",
+"title": "EU Deforestation Regulation (EUDR) applicable from 30 December 2026",
+"headline": "La EUDR se aplicará desde el 30 de diciembre de 2026",
+"summary": "Grandes y medianas empresas desde el 30/12/2026; micro y pequeñas desde el 30/06/2027, salvo la madera ya cubierta por la EUTR. El ámbito de productos se actualizó en septiembre (Reglamento Delegado 2026/2102).",
+"tags": [
+"EUDR",
+"plazos",
+"diligencia debida"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-06-uef-nrr",
+"date": "2026-11-06",
+"region": "eu",
+"category": "politica",
+"source": "UEF",
+"lang": "en",
+"url": "https://www.european-foresters.eu/",
+"title": "What is needed for the Nature Restoration Regulation NRR",
+"headline": "Los forestales europeos publican un libro blanco sobre la Ley de Restauración",
+"summary": "La Unión de Forestales Europeos recoge las conclusiones de su seminario de alto nivel en Berlín (27 de octubre).",
+"tags": [
+"Nature Restoration Law",
+"UEF"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-27-bloomberg-canada-aid",
+"date": "2026-11-27",
+"region": "na",
+"category": "politica",
+"source": "Bloomberg",
+"lang": "en",
+"url": "https://www.bloomberg.com/news/articles/2026-11-27/canada-to-put-billions-more-toward-tariff-hit-softwood-lumber-sector",
+"title": "Canada to Put Billions More Toward Tariff-Hit Softwood Lumber Sector",
+"headline": "Canadá destina miles de millones más a su sector maderero castigado por los aranceles",
+"summary": "Ottawa presenta un plan de ayuda a los productores de madera blanda; el ministro Tim Hodgson defiende un enfoque coordinado con las provincias, que tienen la mayor parte de la competencia.",
+"tags": [
+"aranceles",
+"Canadá",
+"ayudas"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-24-treefrog-usmca",
+"date": "2026-11-24",
+"region": "na",
+"category": "politica",
+"source": "Tree Frog News",
+"lang": "en",
+"url": "https://treefrogcreative.ca/canada-and-lumber-producers-launch-new-challenges-to-us-softwood-lumber-duties-2/",
+"title": "Canada and lumber producers launch new challenges to US softwood duties",
+"headline": "Canadá recurre ante paneles del T-MEC los derechos de EE. UU. sobre la madera blanda",
+"summary": "Canadá y sus productores presentaron el 18 de noviembre dos impugnaciones binacionales contra las revisiones administrativas de 2024, antidumping y compensatorias.",
+"tags": [
+"softwood lumber dispute",
+"T-MEC"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-24-woodbusiness-madisons",
+"date": "2026-11-24",
+"region": "na",
+"category": "mercados",
+"source": "Wood Business",
+"lang": "en",
+"url": "https://www.woodbusiness.ca/lumber-sales-subdued-on-dual-national-holiday-observance/",
+"title": "Lumber sales subdued on dual national holiday observance",
+"headline": "Madera blanda estable: el SPF 2x4 de referencia, en 400 US$/mfbm",
+"summary": "En la semana al 13 de noviembre el Western SPF 2x4 #2&Btr KD se mantuvo en 400 US$, un 10 % menos que un mes antes y un 2 % menos interanual (Madison's Lumber Reporter).",
+"tags": [
+"SPF",
+"precios",
+"Madison's"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-27-gwmi-lumber-futures",
+"date": "2026-11-27",
+"region": "na",
+"category": "mercados",
+"source": "Global Wood Markets Info",
+"lang": "en",
+"url": "https://www.globalwoodmarketsinfo.com/us-lumber-futures-return-to-550-as-canadian-duties-hold-and-mills-cut-capacity/",
+"title": "US lumber futures return to $550 as Canadian duties hold and mills cut capacity",
+"headline": "Los futuros de madera en EE. UU. vuelven a 550 $",
+"summary": "Los derechos a la madera canadiense se mantienen y los aserraderos recortan capacidad.",
+"tags": [
+"futuros",
+"EE. UU."
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-17-gwmi-na-sawmills",
+"date": "2026-11-17",
+"region": "na",
+"category": "industria",
+"source": "Global Wood Markets Info",
+"lang": "en",
+"url": "https://www.globalwoodmarketsinfo.com/",
+"title": "North American sawmills close as new capacity takes shape",
+"headline": "Cierran aserraderos en Norteamérica mientras toma forma nueva capacidad",
+"summary": "El mapa industrial se reordena: cierres en unas regiones y proyectos nuevos en otras.",
+"tags": [
+"aserraderos",
+"capacidad"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-26-treefrog-bc-plan",
+"date": "2026-11-26",
+"region": "na",
+"category": "politica",
+"source": "Tree Frog News",
+"lang": "en",
+"url": "https://treefrogcreative.ca/bc-government-outlines-ambitious-plan-to-revitalize-its-forest-sector/",
+"title": "BC government outlines ambitious plan to revitalize its forest sector",
+"headline": "Columbia Británica presenta un ambicioso plan para revitalizar su sector forestal",
+"summary": "El nuevo Gobierno provincial detalla su estrategia para un sector golpeado por los derechos de EE. UU. y la escasez de fibra.",
+"tags": [
+"Columbia Británica",
+"política forestal"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-23-treefrog-bc-team",
+"date": "2026-11-23",
+"region": "na",
+"category": "politica",
+"source": "Tree Frog News",
+"lang": "en",
+"url": "https://treefrogcreative.ca/bcs-new-conservative-government-names-forestry-leadership-team/",
+"title": "BC's new Conservative government names forestry leadership team",
+"headline": "El nuevo Gobierno conservador de BC nombra a su equipo forestal",
+"summary": "Primer paso del gabinete de Lorne Doerkson para el sector forestal.",
+"tags": [
+"Columbia Británica"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-26-ontario-wood",
+"date": "2026-11-26",
+"region": "na",
+"category": "industria",
+"source": "Gobierno de Ontario",
+"lang": "en",
+"url": "https://news.ontario.ca/en/release/1008328/ontario-investing-more-than-36-million-to-grow-made-in-ontario-wood-manufacturing",
+"title": "Ontario Investing More Than $3.6 Million to Grow Made-in-Ontario Wood Manufacturing",
+"headline": "Ontario invierte más de 3,6 M$ en la manufactura de madera local",
+"summary": "Apoyo provincial a la transformación de la madera mientras Ottawa prepara su paquete forestal.",
+"tags": [
+"Ontario",
+"ayudas"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-26-ppc-temiscaming",
+"date": "2026-11-26",
+"region": "na",
+"category": "industria",
+"source": "Pulp & Paper Canada",
+"lang": "en",
+"url": "https://www.pulpandpapercanada.com/tpi-shares-plan-to-restart-temiscaming-pulp-mill/",
+"title": "Temiscaming Precision Industries shares plan to restart Témiscaming pulp mill",
+"headline": "Presentan un plan para reabrir la fábrica de celulosa de Témiscaming (Quebec)",
+"summary": "Temiscaming Precision Industries expone cómo pretende reiniciar la planta.",
+"tags": [
+"Quebec",
+"celulosa"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-26-scpr-paper-mills",
+"date": "2026-11-26",
+"region": "na",
+"category": "industria",
+"source": "South Carolina Public Radio",
+"lang": "en",
+"url": "https://www.southcarolinapublicradio.org/show/south-carolina-business-review/2026-11-26/paper-mill-closures-affecting-sc-economy",
+"title": "Paper mill closures affecting South Carolina economy",
+"headline": "Los cierres de papeleras pasan factura a la economía de Carolina del Sur",
+"summary": "Repercusión económica regional de los cierres de fábricas de papel en el sureste de EE. UU.",
+"tags": [
+"papel",
+"EE. UU. sureste"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-16-gwmi-mercer",
+"date": "2026-11-16",
+"region": "na",
+"category": "industria",
+"source": "Global Wood Markets Info",
+"lang": "en",
+"url": "https://www.globalwoodmarketsinfo.com/moodys-and-fitch-downgrade-mercer-after-chapter-11-filing-following-earlier-sp-cuts/",
+"title": "Moody's and Fitch downgrade Mercer after Chapter 11 filing, following earlier S&P cuts",
+"headline": "Moody's y Fitch rebajan a Mercer tras acogerse al Capítulo 11",
+"summary": "La celulosera, con fábricas en Canadá y Alemania, pasa además a cotizar en el mercado OTC mientras se reestructura.",
+"tags": [
+"Mercer",
+"celulosa",
+"Capítulo 11"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-12-gwmi-conifex",
+"date": "2026-11-12",
+"region": "na",
+"category": "industria",
+"source": "Global Wood Markets Info",
+"lang": "en",
+"url": "https://www.globalwoodmarketsinfo.com/conifex-needs-further-funding-to-operate-beyond-december/",
+"title": "Conifex needs further funding to operate beyond December",
+"headline": "Conifex necesita más financiación para operar más allá de diciembre",
+"summary": "El productor canadiense de madera aserrada busca liquidez.",
+"tags": [
+"Canadá",
+"aserraderos"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-26-lesprom-canada-jobs",
+"date": "2026-11-26",
+"region": "na",
+"category": "industria",
+"source": "Lesprom",
+"lang": "en",
+"url": "https://www.lesprom.com/en/news/Canadas_sawmills_shed_more_than_half_their_jobs_in_25_years_125475/",
+"title": "Canada's sawmills shed more than half their jobs in 25 years",
+"headline": "Los aserraderos canadienses han perdido más de la mitad de sus empleos en 25 años",
+"summary": "Datos de empleo del aserrío canadiense en el último cuarto de siglo.",
+"tags": [
+"empleo",
+"Canadá"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-16-gwmi-hardwood-logs",
+"date": "2026-11-16",
+"region": "na",
+"category": "politica",
+"source": "Global Wood Markets Info",
+"lang": "en",
+"url": "https://www.globalwoodmarketsinfo.com/can-restricting-log-exports-revive-the-us-hardwood-industry/",
+"title": "Can restricting log exports revive the US hardwood industry?",
+"headline": "¿Restringir la exportación de trozas reactivaría la industria de frondosas de EE. UU.?",
+"summary": "Análisis del debate sobre limitar las exportaciones de madera en rollo de frondosas.",
+"tags": [
+"frondosas",
+"exportación"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-26-yahoo-wildfire",
+"date": "2026-11-26",
+"region": "na",
+"category": "riesgos",
+"source": "Yahoo News",
+"lang": "en",
+"url": "https://www.yahoo.com/news/us/articles/top-official-admits-wrong-decisions-100000280.html",
+"title": "Top official admits 'wrong decisions' and 'deaths' will result from wildfire shake-up",
+"headline": "Un alto cargo admite que la reestructuración antiincendios de EE. UU. traerá errores",
+"summary": "Contexto: la Administración reorganiza el Servicio Forestal y concentra medios de extinción en el nuevo US Wildland Fire Service de Interior.",
+"tags": [
+"incendios",
+"US Forest Service"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-27-mainemonitor-oldgrowth",
+"date": "2026-11-27",
+"region": "na",
+"category": "clima",
+"source": "The Maine Monitor",
+"lang": "en",
+"url": "https://themainemonitor.org/conserving-old-growth-forests/",
+"title": "How to conserve Maine's old-growth forests",
+"headline": "Cómo conservar los bosques maduros de Maine",
+"summary": "Debate sobre la protección de los escasos rodales maduros del noreste.",
+"tags": [
+"bosques maduros",
+"conservación"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-19-treefrog-slb",
+"date": "2026-11-19",
+"region": "na",
+"category": "construccion",
+"source": "Tree Frog News",
+"lang": "en",
+"url": "https://treefrogcreative.ca/softwood-lumber-board-highlights-progress-in-expanding-wood-construction-markets/",
+"title": "Softwood Lumber Board Highlights Progress in Expanding Wood Construction Markets",
+"headline": "El Softwood Lumber Board impulsa la construcción en madera en EE. UU.",
+"summary": "Representantes de diez grandes ciudades participaron en un taller SLB-C40 en Portland sobre madera masiva; WoodWorks apoya edificios residenciales de seis plantas en California.",
+"tags": [
+"mass timber",
+"EE. UU."
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-18-afpa-printing",
+"date": "2026-11-18",
+"region": "na",
+"category": "mercados",
+"source": "AF&PA",
+"lang": "en",
+"url": "https://www.afandpa.org/news",
+"title": "AF&PA Releases October 2026 Printing-Writing Monthly Report",
+"headline": "Los envíos de papel de impresión y escritura en EE. UU. caen un 10 % en el año",
+"summary": "Datos acumulados hasta octubre frente al mismo periodo de 2025.",
+"tags": [
+"papel",
+"estadística"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-26-fordaq-plywood",
+"date": "2026-11-26",
+"region": "na",
+"category": "politica",
+"source": "Fordaq",
+"lang": "en",
+"url": "https://www.fordaq.com/news/Canada_sets_final_dumping_margins_131558.html",
+"title": "Canada sets final dumping margins on Chinese decorative plywood as injury ruling remains pending",
+"headline": "Canadá fija márgenes antidumping definitivos al contrachapado decorativo chino",
+"summary": "Falta aún la decisión sobre el daño a la industria nacional.",
+"tags": [
+"contrachapado",
+"antidumping"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-07-lesprom-import-prices",
+"date": "2026-11-07",
+"region": "na",
+"category": "mercados",
+"source": "Lesprom",
+"lang": "en",
+"url": "https://www.lesprom.com/en/news/North_America_softwood_lumber_import_price_benchmark_falls_2_7_while_tropical_lumber_rises_4_0_125122",
+"title": "North America softwood lumber import price benchmark falls 2.7% while tropical lumber rises 4.0%",
+"headline": "Cae un 2,7 % el precio de importación de madera blanda en Norteamérica",
+"summary": "En EE. UU., con el 91 % del mercado, los precios bajaron un 2,6 % y el volumen importado un 4,3 %; la madera tropical subió un 4 %.",
+"tags": [
+"importación",
+"precios"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-27-gwmi-china-logs",
+"date": "2026-11-27",
+"region": "gl",
+"category": "mercados",
+"source": "Global Wood Markets Info",
+"lang": "en",
+"url": "https://www.globalwoodmarketsinfo.com/china-is-growing-more-of-its-own-timber-now-it-wants-bigger-logs/",
+"title": "China is growing more of its own timber. Now it wants bigger logs",
+"headline": "China produce más madera propia y ahora busca trozas más gruesas",
+"summary": "El mayor importador del mundo cambia lo que pide a sus proveedores.",
+"tags": [
+"China",
+"troza"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-27-gwmi-china-imports",
+"date": "2026-11-27",
+"region": "gl",
+"category": "mercados",
+"source": "Global Wood Markets Info",
+"lang": "en",
+"url": "https://www.globalwoodmarketsinfo.com/china-imports-more-softwood-logs-as-softwood-lumber-purchases-fall-11/",
+"title": "China imports more softwood logs as softwood lumber purchases fall 11%",
+"headline": "China importa más trozas de coníferas y un 11 % menos de madera aserrada",
+"summary": "China compra más madera en rollo y menos madera ya aserrada.",
+"tags": [
+"China",
+"importación"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-24-gwmi-siberia",
+"date": "2026-11-24",
+"region": "gl",
+"category": "politica",
+"source": "Global Wood Markets Info",
+"lang": "en",
+"url": "https://www.globalwoodmarketsinfo.com/14-smuggling-cases-put-siberias-softwood-trade-under-scrutiny/",
+"title": "14 smuggling cases put Siberia's softwood trade under scrutiny",
+"headline": "Catorce casos de contrabando ponen bajo la lupa la madera de Siberia",
+"summary": "Más presión sobre la trazabilidad del comercio ruso de coníferas.",
+"tags": [
+"Rusia",
+"legalidad"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-17-gwmi-russia",
+"date": "2026-11-17",
+"region": "gl",
+"category": "mercados",
+"source": "Global Wood Markets Info",
+"lang": "en",
+"url": "https://www.globalwoodmarketsinfo.com/russian-timber-companies-search-for-new-markets-and-a-profit/",
+"title": "Russian timber companies search for new markets—and a profit",
+"headline": "Las madereras rusas buscan nuevos mercados y rentabilidad",
+"summary": "Con el mercado europeo cerrado por las sanciones, el sector ruso busca salidas alternativas.",
+"tags": [
+"Rusia",
+"comercio"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-23-gwmi-sumitomo",
+"date": "2026-11-23",
+"region": "gl",
+"category": "mercados",
+"source": "Global Wood Markets Info",
+"lang": "en",
+"url": "https://www.globalwoodmarketsinfo.com/gwmi-interviews-sumitomo-forestrys-hiroki-hayashi-on-the-outlook-for-european-lumber-in-japan/",
+"title": "GWMI Interviews: Sumitomo Forestry's Hiroki Hayashi on the outlook for European lumber in Japan",
+"headline": "Sumitomo Forestry: perspectivas de la madera europea en Japón",
+"summary": "Japón es un destino clave para la madera laminada y aserrada sueca y finlandesa.",
+"tags": [
+"Japón",
+"exportación"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-25-euwid-vietnam",
+"date": "2026-11-25",
+"region": "gl",
+"category": "industria",
+"source": "EUWID Pulp & Paper",
+"lang": "en",
+"url": "https://www.euwid-paper.com/topic/pulp/",
+"title": "Vietnam seeks substantial expansion of its pulp and paper production",
+"headline": "Vietnam quiere ampliar con fuerza su producción de celulosa y papel",
+"summary": "Su estrategia fija para 2030 entre 1 y 1,5 Mt anuales de celulosa química y de 10 a 13 Mt de papel de embalaje.",
+"tags": [
+"Vietnam",
+"celulosa"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-06-riotimes-suzano",
+"date": "2026-11-06",
+"region": "gl",
+"category": "industria",
+"source": "The Rio Times",
+"lang": "en",
+"url": "https://www.riotimesonline.com/brazil-pulp-giant-suzano-profit-up-6-percent/",
+"title": "Brazil Pulp Giant Suzano's Profit Up 6%",
+"headline": "Suzano gana un 6 % más en el tercer trimestre",
+"summary": "Beneficio de unos 379 M US$ (2.080 M R$); vendió 3,2 Mt de celulosa en el trimestre.",
+"tags": [
+"Brasil",
+"celulosa",
+"eucalipto"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-06-latercera-cmpc",
+"date": "2026-11-06",
+"region": "gl",
+"category": "industria",
+"source": "La Tercera",
+"lang": "es",
+"url": "https://www.latercera.com/etiqueta/celulosa/",
+"title": "Ganancias de CMPC anotan fuerte baja por menores precios de celulosa",
+"headline": "Fuerte caída de los beneficios de CMPC por la bajada de la celulosa",
+"summary": "La chilena ganó 34 M US$ en el tercer trimestre mientras prepara su megaproyecto Natureza en Brasil.",
+"tags": [
+"Chile",
+"celulosa",
+"CMPC"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-27-woodcentral-halo",
+"date": "2026-11-27",
+"region": "gl",
+"category": "construccion",
+"source": "Wood Central",
+"lang": "en",
+"url": "https://woodcentral.com.au/halo-tower-sydney-multiplex/",
+"title": "World's Tallest Plyscraper to Tower Over Sydney as Multiplex Signs On",
+"headline": "El rascacielos de madera más alto del mundo se alzará en Sídney",
+"summary": "La constructora Multiplex se suma al proyecto Halo, una torre híbrida de madera.",
+"tags": [
+"Australia",
+"rascacielos",
+"mass timber"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-18-carbonbrief-cop31",
+"date": "2026-11-18",
+"region": "gl",
+"category": "clima",
+"source": "Carbon Brief",
+"lang": "en",
+"url": "https://www.carbonbrief.org/cropped-18-november-2026-cop31-special-edition",
+"title": "Cropped 18 November 2026: COP31 special edition",
+"headline": "COP31: pocas promesas nuevas para el fondo de bosques tropicales",
+"summary": "En el evento de bosques solo surgieron 88 M US$ nuevos de filántropos para el Tropical Forest Forever Facility; varios países reiteraron compromisos previos.",
+"tags": [
+"COP31",
+"TFFF",
+"financiación"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-11-hrw-netherlands-tfff",
+"date": "2026-11-11",
+"region": "gl",
+"category": "clima",
+"source": "Human Rights Watch",
+"lang": "en",
+"url": "https://www.hrw.org/news/2026/11/11/hope-for-worlds-forests-and-their-defenders-at-cop31",
+"title": "Hope for World's Forests and Their Defenders at COP31",
+"headline": "Países Bajos invertirá hasta 500 M US$ en el fondo de bosques tropicales",
+"summary": "El TFFF invierte capital y paga a los países tropicales que demuestran conservar sus bosques.",
+"tags": [
+"TFFF",
+"Países Bajos"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-24-otp-cop31",
+"date": "2026-11-24",
+"region": "gl",
+"category": "clima",
+"source": "One Tree Planted",
+"lang": "en",
+"url": "https://onetreeplanted.org/blogs/stories/cop31-reforestation-wins",
+"title": "7 Ways COP31 Moved Restoration Forward",
+"headline": "COP31 acaba sin acuerdo, pero el TFFF suma 8.200 M US$",
+"summary": "La cumbre terminó el 22 de noviembre sin texto adoptado. Al menos el 20 % de los pagos del TFFF irá a pueblos indígenas y comunidades; nace un compromiso para restaurar 30 Mha de turberas.",
+"tags": [
+"COP31",
+"restauración",
+"turberas"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-27-aw-michelin",
+"date": "2026-11-27",
+"region": "gl",
+"category": "politica",
+"source": "Automotive World",
+"lang": "en",
+"url": "https://www.automotiveworld.com/news/michelin-meets-eu-deforestation-rules-across-global-supply/",
+"title": "Michelin meets EU deforestation rules across global supply",
+"headline": "Michelin ya compra solo caucho natural libre de deforestación",
+"summary": "Usa unas 750.000 t al año y pide que la EUDR se aplique igual a todos los compradores.",
+"tags": [
+"EUDR",
+"caucho"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-13-mongabay-honduras",
+"date": "2026-11-13",
+"region": "gl",
+"category": "clima",
+"source": "Mongabay",
+"lang": "en",
+"url": "https://news.mongabay.com/list/deforestation/",
+"title": "Honduras declares 'environmental emergency' in Río Plátano Biosphere Reserve",
+"headline": "Honduras declara emergencia ambiental en la Reserva de la Biosfera del Río Plátano",
+"summary": "Medida ante la presión de la deforestación sobre esta reserva de la Mosquitia hondureña.",
+"tags": [
+"Honduras",
+"deforestación"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-05-mongabay-ghana",
+"date": "2026-11-05",
+"region": "gl",
+"category": "politica",
+"source": "Mongabay",
+"lang": "en",
+"url": "https://news.mongabay.com/list/forests/",
+"title": "How Ghana's new license to sell sustainable timber improves institutions & cooperation",
+"headline": "Cómo la licencia FLEGT de Ghana mejora instituciones y cooperación",
+"summary": "Ghana fue el primer país africano en emitir licencias FLEGT, un activo de cara a la EUDR.",
+"tags": [
+"FLEGT",
+"Ghana",
+"legalidad"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-05-mongabay-cacao",
+"date": "2026-11-05",
+"region": "gl",
+"category": "clima",
+"source": "Mongabay",
+"lang": "en",
+"url": "https://news.mongabay.com/list/forests/",
+"title": "Amazon mapping shows cacao expansion without deforestation in Brazil",
+"headline": "En la Amazonía brasileña el cacao se expande sin deforestar",
+"summary": "Un estudio cartográfico indica que la expansión reciente del cacao no ha supuesto nueva deforestación.",
+"tags": [
+"Brasil",
+"Amazonía"
+],
+"added": "2026-11-29T13:30:00+01:00"
+},
+{
+"id": "2026-11-28-ecoticias-cose-pacto",
+"date": "2026-11-28",
+"region": "es",
+"category": "politica",
+"source": "Ecoticias (EFE)",
+"lang": "es",
+"url": "https://www.ecoticias.com/medio-ambiente/sector-forestal-exige-pacto-estado-bosques-acusa-partidos",
+"title": "El sector forestal exige un Pacto de Estado por los Bosques y lamenta que los partidos solo se acuerden del monte cuando arde",
+"headline": "COSE reclama un Pacto de Estado por los Bosques antes de las elecciones generales",
+"summary": "Los selvicultores piden financiación plurianual, incentivos fiscales para propietarios y pago por servicios ambientales. Recuerdan que el 72 % del terreno forestal es privado y está muy fragmentado, y estiman que prevenir cuesta unos 3.000 €/ha.",
+"tags": [
+"COSE",
+"propiedad privada",
+"elecciones"
+],
+"added": "2026-11-29T13:50:00+01:00"
+},
+{
+"id": "2026-11-19-ms-balance-incendios",
+"date": "2026-11-19",
+"region": "es",
+"category": "riesgos",
+"source": "Madera Sostenible",
+"lang": "es",
+"url": "https://www.madera-sostenible.com/forestal/balance-2026-los-grandes-incendios-forestales-vuelven-a-reventar-las-estadisticas/",
+"title": "Balance 2026: los grandes INCENDIOS FORESTALES vuelven a reventar las estadísticas",
+"headline": "Balance de incendios 2026: 279.413 ha quemadas, un 137 % más que la media del decenio",
+"summary": "Con datos del MITECO recogidos por Greenpeace, España registró 8.767 incendios (+8,5 % sobre la media). El mayor fue el de Niebla (Huelva), con 39.821 ha.",
+"tags": [
+"incendios",
+"MITECO",
+"prevención"
+],
+"added": "2026-11-29T13:50:00+01:00"
+},
+{
+"id": "2026-11-06-maderea-licitaciones-q3",
+"date": "2026-11-06",
+"region": "es",
+"category": "mercados",
+"source": "Maderea",
+"lang": "es",
+"url": "https://www.maderea.es/licitaciones-madera-espana-tercer-trimestre-2026/",
+"title": "El valor de la madera licitada en España crece un 92 % y supera los 25 millones de euros",
+"headline": "Subastas de madera en España: 25 M€ de valor de salida en el tercer trimestre (+92 %)",
+"summary": "Se licitaron 903.657 m³ en 200 subastas. Álava lidera en volumen y León en valor; el pino silvestre es la especie más ofertada y el chopo supera los 80 €/m³ de media ponderada.",
+"tags": [
+"subastas",
+"precios",
+"chopo"
+],
+"added": "2026-11-29T13:50:00+01:00"
+},
+{
+"id": "2026-11-06-ms-fimma-maderalia",
+"date": "2026-11-06",
+"region": "es",
+"category": "industria",
+"source": "Madera Sostenible",
+"lang": "es",
+"url": "https://www.madera-sostenible.com/destacada/fimma-maderalia-2026-refuerza-su-proyeccion-internacional-con-mas-de-900-firmas-de-28-paises/",
+"title": "FIMMA + Maderalia 2026 refuerza su proyección internacional con más de 900 firmas de 28 países",
+"headline": "FIMMA + Maderalia reúne en Valencia a 927 firmas de 28 países",
+"summary": "La feria de maquinaria, madera y mueble (10–13 de noviembre) contó con 447 expositores directos, un 3 % más que en la edición de 2024.",
+"tags": [
+"ferias",
+"maquinaria",
+"Valencia"
+],
+"added": "2026-11-29T13:50:00+01:00"
+},
+{
+"id": "2026-11-17-alimarket-aspapel-retos",
+"date": "2026-11-17",
+"region": "es",
+"category": "politica",
+"source": "Alimarket",
+"lang": "es",
+"url": "https://www.alimarket.es/envase/noticia/434543/aspapel-lanza-ocho-retos-al-proximo-gobierno",
+"title": "Aspapel lanza ocho retos al próximo Gobierno",
+"headline": "La industria papelera plantea ocho retos al próximo Gobierno",
+"summary": "Aspapel pide un marco para industrias intensivas en energía, apoyo a la electrificación del calor y permisos ambientales más rápidos (hoy unos 24 meses frente a un plazo legal de seis), y subir la deducción por I+D del 12 % al 25 %.",
+"tags": [
+"papel",
+"energía",
+"Aspapel"
+],
+"added": "2026-11-29T13:50:00+01:00"
+},
+{
+"id": "2026-10-29-boe-rd-biomasa",
+"date": "2026-10-29",
+"region": "es",
+"category": "politica",
+"source": "BOE",
+"lang": "es",
+"url": "https://www.boe.es/boe/dias/2026/10/29/pdfs/BOE-A-2026-22615.pdf",
+"title": "Real Decreto 926/2026, de 28 de octubre, sobre biocarburantes, biolíquidos y combustibles de biomasa",
+"headline": "Nuevo real decreto sobre el uso energético de la biomasa forestal",
+"summary": "El RD 926/2026 incorpora el principio de uso en cascada de la biomasa y limita el apoyo a la electricidad generada con biomasa forestal en plantas solo eléctricas, salvo excepciones.",
+"tags": [
+"biomasa",
+"RED III",
+"uso en cascada"
+],
+"added": "2026-11-29T13:50:00+01:00"
+},
+{
+"id": "2026-10-08-ence-navia-200m",
+"date": "2026-10-08",
+"region": "es",
+"category": "industria",
+"source": "Ence",
+"lang": "en",
+"url": "https://ence.es/en/ence-drives-a-new-phase-of-industrial-development-positioning-asturias-as-a-european-benchmark-following-investment-of-more-than-e200-million/",
+"title": "Ence drives a new phase of industrial development, positioning Asturias as a European benchmark following investment of more than €200 million",
+"headline": "Ence inaugura en Navia tres proyectos con más de 200 M€ de inversión",
+"summary": "Una línea de celulosa fluff, una nueva línea de preparación de madera y la descarbonización de los hornos de cal de la biofábrica asturiana.",
+"tags": [
+"Ence",
+"celulosa",
+"Asturias"
+],
+"added": "2026-11-29T13:50:00+01:00"
+},
+{
+"id": "2026-10-27-ence-q3",
+"date": "2026-10-27",
+"region": "es",
+"category": "industria",
+"source": "Ence",
+"lang": "en",
+"url": "https://ence.es/en/ence-posts-a-profit-of-over-10-million-in-the-third-quarter-and-has-now-recorded-two-consecutive-quarters-of-profit-driven-by-pulp-prices-and-cost-reductions/",
+"title": "Ence posts a profit of over 10 million in the third quarter and has now recorded two consecutive quarters of profit",
+"headline": "Ence gana más de 10 M€ en el tercer trimestre",
+"summary": "Suma dos trimestres seguidos en beneficios gracias a los precios de la celulosa y la reducción de costes.",
+"tags": [
+"Ence",
+"resultados"
+],
+"added": "2026-11-29T13:50:00+01:00"
+},
+{
+"id": "2026-11-10-ence-magnon-merida",
+"date": "2026-11-10",
+"region": "es",
+"category": "bioeconomia",
+"source": "Ence",
+"lang": "en",
+"url": "https://ence.es/en/magnon-green-energy-advances-its-industrial-investment-plans-for-merida-with-a-renewable-fuels-project-targeting-300000-tonnes-a-year/",
+"title": "Magnon Green Energy advances its industrial investment plans for Mérida with a renewable fuels project targeting 300,000 tonnes a year",
+"headline": "Magnon (Ence) avanza un proyecto de combustibles renovables de 300.000 t/año en Mérida",
+"summary": "La filial de energía de Ence impulsa su plan industrial en Extremadura.",
+"tags": [
+"biocombustibles",
+"Extremadura"
+],
+"added": "2026-11-29T13:50:00+01:00"
+},
+{
+"id": "2026-10-20-xunta-madeira-vivenda",
+"date": "2026-10-20",
+"region": "es",
+"category": "construccion",
+"source": "Xunta de Galicia",
+"lang": "gl",
+"url": "https://www.xunta.gal/notas-de-prensa/-/nova/029618/rueda-reivindica-potencial-madera-gallega-como-solucion-clave-materia-vivienda",
+"title": "Rueda reivindica o potencial da madeira galega como solución clave en materia de vivenda",
+"headline": "Galicia defiende su madera como solución para la vivienda",
+"summary": "Rueda destaca un sector que factura más de 2.500 M€ y emplea a más de 20.000 familias; la Xunta ha movilizado 14,3 M€ desde 2020 para fomentar la madera estructural en edificación.",
+"tags": [
+"Galicia",
+"vivienda",
+"madera estructural"
+],
+"added": "2026-11-29T13:50:00+01:00"
+},
+{
+"id": "2026-11-20-coitf-robledales",
+"date": "2026-11-20",
+"region": "es",
+"category": "silvicultura",
+"source": "Colegio de Forestales",
+"lang": "es",
+"url": "https://www.forestales.net/contenidos/la-gestion-selvicola-de-los-robledales-puede-abrir-nuevas-oportunidades-para-producir-madera-de-calidad-en-espana",
+"title": "La gestión selvícola de los robledales puede abrir nuevas oportunidades para producir madera de calidad en España",
+"headline": "Los robledales, una oportunidad para producir madera de calidad en España",
+"summary": "Sesión del Café Forestal del Colegio sobre gestión de robledales en monte alto y monte bajo orientada a madera de calidad.",
+"tags": [
+"roble",
+"selvicultura",
+"madera de calidad"
+],
+"added": "2026-11-29T13:50:00+01:00"
+}
+]
+}
